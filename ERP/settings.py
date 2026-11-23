@@ -61,7 +61,10 @@ INSTALLED_APPS = [
     'Planning',
     'Account',
     'Maintenance',
-    
+    # supplier_intelligence
+    'supplier_intelligence',
+    'chatbot',
+
     
    
 

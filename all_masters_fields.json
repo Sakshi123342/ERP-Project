@@ -1,0 +1,3080 @@
+[
+    {
+        "model_name": "TaxDetails",
+        "table_name": "All_Masters_taxdetails",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "HSN_SAC_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "HSN_SAC_Desc",
+                "type": "CharField"
+            },
+            {
+                "name": "CGST",
+                "type": "CharField"
+            },
+            {
+                "name": "SGST",
+                "type": "CharField"
+            },
+            {
+                "name": "IGST",
+                "type": "CharField"
+            },
+            {
+                "name": "UTGST",
+                "type": "CharField"
+            },
+            {
+                "name": "export_SGST",
+                "type": "CharField"
+            },
+            {
+                "name": "export_CGST",
+                "type": "CharField"
+            },
+            {
+                "name": "export_IGST",
+                "type": "CharField"
+            },
+            {
+                "name": "Cess",
+                "type": "CharField"
+            },
+            {
+                "name": "Is_Exempt",
+                "type": "CharField"
+            },
+            {
+                "name": "Type",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "TaxCode",
+        "table_name": "All_Masters_taxcode",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Tax_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Tax_Desc",
+                "type": "CharField"
+            },
+            {
+                "name": "Module",
+                "type": "CharField"
+            },
+            {
+                "name": "GST_Tax_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "CGST",
+                "type": "CharField"
+            },
+            {
+                "name": "SGST",
+                "type": "CharField"
+            },
+            {
+                "name": "IGST",
+                "type": "CharField"
+            },
+            {
+                "name": "Cess",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Cut_Wise",
+        "table_name": "All_Masters_cut_wise",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "HSN_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Cust_Name",
+                "type": "CharField"
+            },
+            {
+                "name": "Item",
+                "type": "CharField"
+            },
+            {
+                "name": "Cust_PO_NO",
+                "type": "CharField"
+            },
+            {
+                "name": "CGST",
+                "type": "CharField"
+            },
+            {
+                "name": "SGST",
+                "type": "CharField"
+            },
+            {
+                "name": "IGST",
+                "type": "CharField"
+            },
+            {
+                "name": "UTGST",
+                "type": "CharField"
+            },
+            {
+                "name": "EXPORT_CGST",
+                "type": "CharField"
+            },
+            {
+                "name": "EXPORT_SGST",
+                "type": "CharField"
+            },
+            {
+                "name": "EXPORT_IGST",
+                "type": "CharField"
+            },
+            {
+                "name": "CESS",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "ExcelFile",
+        "table_name": "All_Masters_excelfile",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "file",
+                "type": "FileField"
+            },
+            {
+                "name": "uploaded_at",
+                "type": "DateTimeField"
+            }
+        ]
+    },
+    {
+        "model_name": "ItemMaster",
+        "table_name": "All_Masters_itemmaster",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Main_Group",
+                "type": "CharField"
+            },
+            {
+                "name": "SE_Item",
+                "type": "CharField"
+            },
+            {
+                "name": "Unit_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Part_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Cut_Weight_kg",
+                "type": "CharField"
+            },
+            {
+                "name": "Rate",
+                "type": "CharField"
+            },
+            {
+                "name": "Revision_No",
+                "type": "CharField"
+            },
+            {
+                "name": "Item_Size",
+                "type": "CharField"
+            },
+            {
+                "name": "Heat_Treatment",
+                "type": "CharField"
+            },
+            {
+                "name": "Color_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Min_Rate",
+                "type": "CharField"
+            },
+            {
+                "name": "Length",
+                "type": "CharField"
+            },
+            {
+                "name": "Shape",
+                "type": "CharField"
+            },
+            {
+                "name": "Rate_Remark",
+                "type": "CharField"
+            },
+            {
+                "name": "Metal_Type",
+                "type": "CharField"
+            },
+            {
+                "name": "Specific_Gravity",
+                "type": "CharField"
+            },
+            {
+                "name": "Item_Group",
+                "type": "CharField"
+            },
+            {
+                "name": "Name_Description",
+                "type": "CharField"
+            },
+            {
+                "name": "Store_Location",
+                "type": "CharField"
+            },
+            {
+                "name": "Route",
+                "type": "CharField"
+            },
+            {
+                "name": "Parent_FG_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Finish_Weight",
+                "type": "CharField"
+            },
+            {
+                "name": "Sector",
+                "type": "CharField"
+            },
+            {
+                "name": "SAC_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Item_Sector",
+                "type": "CharField"
+            },
+            {
+                "name": "Hardness",
+                "type": "CharField"
+            },
+            {
+                "name": "Male",
+                "type": "CharField"
+            },
+            {
+                "name": "Max_Rate",
+                "type": "CharField"
+            },
+            {
+                "name": "Thickness",
+                "type": "CharField"
+            },
+            {
+                "name": "Diameter",
+                "type": "CharField"
+            },
+            {
+                "name": "Other_Desce",
+                "type": "CharField"
+            },
+            {
+                "name": "Metal",
+                "type": "CharField"
+            },
+            {
+                "name": "Finish",
+                "type": "CharField"
+            },
+            {
+                "name": "Subgroup",
+                "type": "CharField"
+            },
+            {
+                "name": "HSN_SAC_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Gross_Weight",
+                "type": "CharField"
+            },
+            {
+                "name": "Tool_Die_Life",
+                "type": "CharField"
+            },
+            {
+                "name": "Resharpening_Reconditionning",
+                "type": "CharField"
+            },
+            {
+                "name": "Item_ClassName",
+                "type": "CharField"
+            },
+            {
+                "name": "QC_Application",
+                "type": "CharField"
+            },
+            {
+                "name": "Jominy",
+                "type": "CharField"
+            },
+            {
+                "name": "Microstructure",
+                "type": "CharField"
+            },
+            {
+                "name": "Drawing_No",
+                "type": "CharField"
+            },
+            {
+                "name": "Width",
+                "type": "CharField"
+            },
+            {
+                "name": "Old_ERP_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Note",
+                "type": "CharField"
+            },
+            {
+                "name": "KgMM3",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "ItemTable",
+        "table_name": "All_Masters_itemtable",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "main_group",
+                "type": "CharField"
+            },
+            {
+                "name": "item_group",
+                "type": "CharField"
+            },
+            {
+                "name": "part_no",
+                "type": "CharField"
+            },
+            {
+                "name": "Unit_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Part_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Cut_Weight_kg",
+                "type": "CharField"
+            },
+            {
+                "name": "Rate",
+                "type": "CharField"
+            },
+            {
+                "name": "Revision_No",
+                "type": "CharField"
+            },
+            {
+                "name": "Item_Size",
+                "type": "CharField"
+            },
+            {
+                "name": "Heat_Treatment",
+                "type": "CharField"
+            },
+            {
+                "name": "Color_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Min_Rate",
+                "type": "CharField"
+            },
+            {
+                "name": "Length",
+                "type": "CharField"
+            },
+            {
+                "name": "Shape",
+                "type": "CharField"
+            },
+            {
+                "name": "Rate_Remark",
+                "type": "CharField"
+            },
+            {
+                "name": "Metal_Type",
+                "type": "CharField"
+            },
+            {
+                "name": "Specific_Gravity",
+                "type": "CharField"
+            },
+            {
+                "name": "Name_Description",
+                "type": "CharField"
+            },
+            {
+                "name": "Store_Location",
+                "type": "CharField"
+            },
+            {
+                "name": "Route",
+                "type": "CharField"
+            },
+            {
+                "name": "Parent_FG_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Finish_Weight",
+                "type": "CharField"
+            },
+            {
+                "name": "Sector",
+                "type": "CharField"
+            },
+            {
+                "name": "SAC_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Item_Sector",
+                "type": "CharField"
+            },
+            {
+                "name": "Hardness",
+                "type": "CharField"
+            },
+            {
+                "name": "Male",
+                "type": "CharField"
+            },
+            {
+                "name": "Max_Rate",
+                "type": "CharField"
+            },
+            {
+                "name": "Thickness",
+                "type": "CharField"
+            },
+            {
+                "name": "Diameter",
+                "type": "CharField"
+            },
+            {
+                "name": "Other_Desce",
+                "type": "CharField"
+            },
+            {
+                "name": "Metal",
+                "type": "CharField"
+            },
+            {
+                "name": "Finish",
+                "type": "CharField"
+            },
+            {
+                "name": "Subgroup",
+                "type": "CharField"
+            },
+            {
+                "name": "HSN_SAC_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Gross_Weight",
+                "type": "CharField"
+            },
+            {
+                "name": "Tool_Die_Life",
+                "type": "CharField"
+            },
+            {
+                "name": "Resharpening_Reconditionning",
+                "type": "CharField"
+            },
+            {
+                "name": "Item_ClassName",
+                "type": "CharField"
+            },
+            {
+                "name": "QC_Application",
+                "type": "CharField"
+            },
+            {
+                "name": "Jominy",
+                "type": "CharField"
+            },
+            {
+                "name": "Microstructure",
+                "type": "CharField"
+            },
+            {
+                "name": "Drawing_No",
+                "type": "CharField"
+            },
+            {
+                "name": "Width",
+                "type": "CharField"
+            },
+            {
+                "name": "Old_ERP_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Note",
+                "type": "CharField"
+            },
+            {
+                "name": "KgMM3",
+                "type": "CharField"
+            },
+            {
+                "name": "created_by",
+                "type": "ForeignKey"
+            },
+            {
+                "name": "is_verified",
+                "type": "BooleanField"
+            }
+        ]
+    },
+    {
+        "model_name": "Item_Master_Data2_Model",
+        "table_name": "All_Masters_item_master_data2_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "item",
+                "type": "OneToOneField"
+            },
+            {
+                "name": "Max_GRN_Qty",
+                "type": "CharField"
+            },
+            {
+                "name": "Scrap_Rate",
+                "type": "CharField"
+            },
+            {
+                "name": "Machine",
+                "type": "CharField"
+            },
+            {
+                "name": "Item_Shelf_Life",
+                "type": "CharField"
+            },
+            {
+                "name": "Item_Wip_Wt",
+                "type": "CharField"
+            },
+            {
+                "name": "Min_Level",
+                "type": "CharField"
+            },
+            {
+                "name": "Inventry_Service",
+                "type": "CharField"
+            },
+            {
+                "name": "CPC_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Auxiliary_Factor",
+                "type": "CharField"
+            },
+            {
+                "name": "Mechanical_Std",
+                "type": "CharField"
+            },
+            {
+                "name": "Tool_Layout_No",
+                "type": "CharField"
+            },
+            {
+                "name": "Is_Service",
+                "type": "CharField"
+            },
+            {
+                "name": "Sales_Conversion_Factor",
+                "type": "CharField"
+            },
+            {
+                "name": "GRN_Conversion_Factor",
+                "type": "CharField"
+            },
+            {
+                "name": "Packing_Cost",
+                "type": "CharField"
+            },
+            {
+                "name": "Production_Lead_Time",
+                "type": "CharField"
+            },
+            {
+                "name": "Buyer",
+                "type": "CharField"
+            },
+            {
+                "name": "Qty_Packing",
+                "type": "CharField"
+            },
+            {
+                "name": "Item_Category",
+                "type": "CharField"
+            },
+            {
+                "name": "Machine_Weight",
+                "type": "CharField"
+            },
+            {
+                "name": "Buffer_Qty",
+                "type": "CharField"
+            },
+            {
+                "name": "MOQ",
+                "type": "CharField"
+            },
+            {
+                "name": "Max_Level",
+                "type": "CharField"
+            },
+            {
+                "name": "BOM_Type",
+                "type": "CharField"
+            },
+            {
+                "name": "Product_Category",
+                "type": "CharField"
+            },
+            {
+                "name": "Over_Head_Rate",
+                "type": "CharField"
+            },
+            {
+                "name": "Valuation_Method",
+                "type": "CharField"
+            },
+            {
+                "name": "Dimensional_Std_Reference",
+                "type": "CharField"
+            },
+            {
+                "name": "Raw_Material_Grade",
+                "type": "CharField"
+            },
+            {
+                "name": "RM_Tolerance",
+                "type": "CharField"
+            },
+            {
+                "name": "FG_Std_Cavity",
+                "type": "CharField"
+            },
+            {
+                "name": "Design_Cost",
+                "type": "CharField"
+            },
+            {
+                "name": "Transport_Cost",
+                "type": "CharField"
+            },
+            {
+                "name": "Purchase_Lead_Time",
+                "type": "CharField"
+            },
+            {
+                "name": "Business_Head",
+                "type": "CharField"
+            },
+            {
+                "name": "Project_Name",
+                "type": "CharField"
+            },
+            {
+                "name": "Department",
+                "type": "CharField"
+            },
+            {
+                "name": "Eoonomical_Batch_Size",
+                "type": "CharField"
+            },
+            {
+                "name": "Re_Order_Level",
+                "type": "CharField"
+            },
+            {
+                "name": "Pre_Shift_Qty",
+                "type": "CharField"
+            },
+            {
+                "name": "Scrap_Item",
+                "type": "CharField"
+            },
+            {
+                "name": "Scrap_Qty",
+                "type": "CharField"
+            },
+            {
+                "name": "Purchase_GL",
+                "type": "CharField"
+            },
+            {
+                "name": "Business_Associate",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Technical_Specification_Model",
+        "table_name": "All_Masters_technical_specification_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "item",
+                "type": "ForeignKey"
+            },
+            {
+                "name": "Specification",
+                "type": "CharField"
+            },
+            {
+                "name": "Parameter",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "NPD_Model",
+        "table_name": "All_Masters_npd_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "item",
+                "type": "ForeignKey"
+            },
+            {
+                "name": "NPD",
+                "type": "CharField"
+            },
+            {
+                "name": "CustomerName",
+                "type": "CharField"
+            },
+            {
+                "name": "NPD_Qty",
+                "type": "CharField"
+            },
+            {
+                "name": "NPD_Due_Date",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "MainGroup2",
+        "table_name": "All_Masters_maingroup2",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "prefix",
+                "type": "CharField"
+            },
+            {
+                "name": "subgroup_code",
+                "type": "CharField"
+            },
+            {
+                "name": "subgroup_name",
+                "type": "CharField"
+            },
+            {
+                "name": "inventory",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "ItemGroup2",
+        "table_name": "All_Masters_itemgroup2",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "main_group_name",
+                "type": "CharField"
+            },
+            {
+                "name": "prefix",
+                "type": "CharField"
+            },
+            {
+                "name": "group_name",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "MainGroup_Model",
+        "table_name": "All_Masters_maingroup_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Prefix",
+                "type": "CharField"
+            },
+            {
+                "name": "Sub_Group_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Sub_Group_Name",
+                "type": "CharField"
+            },
+            {
+                "name": "Inventory",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "UnitCode_Model",
+        "table_name": "All_Masters_unitcode_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "UnitName",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "TDC_Model",
+        "table_name": "All_Masters_tdc_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Prefix",
+                "type": "CharField"
+            },
+            {
+                "name": "Name",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "MetalType_Model",
+        "table_name": "All_Masters_metaltype_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Prefix",
+                "type": "CharField"
+            },
+            {
+                "name": "MetalType",
+                "type": "CharField"
+            },
+            {
+                "name": "ItemSizeUnit",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Item_Group_Item_Master_Model",
+        "table_name": "All_Masters_item_group_item_master_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "MainGroupName",
+                "type": "CharField"
+            },
+            {
+                "name": "Prefix",
+                "type": "CharField"
+            },
+            {
+                "name": "GroupName",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Store_Location_Item_Master_Model",
+        "table_name": "All_Masters_store_location_item_master_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "EnterStoreName",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Route_Item_Master_Model",
+        "table_name": "All_Masters_route_item_master_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Prefix",
+                "type": "CharField"
+            },
+            {
+                "name": "Name",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Parent_FG_Code_Item_Master_Model",
+        "table_name": "All_Masters_parent_fg_code_item_master_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Parent_FG_Code",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Sector_Item_Master_Model",
+        "table_name": "All_Masters_sector_item_master_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Sector_Prefix",
+                "type": "CharField"
+            },
+            {
+                "name": "Sector_Name",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Item_Section_Item_Master_Model",
+        "table_name": "All_Masters_item_section_item_master_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Prefix",
+                "type": "CharField"
+            },
+            {
+                "name": "Section_Name",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Type_Grade_New_Model",
+        "table_name": "All_Masters_type_grade_new_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "SubGroup",
+                "type": "CharField"
+            },
+            {
+                "name": "Prefix",
+                "type": "CharField"
+            },
+            {
+                "name": "Item_Grade_Name",
+                "type": "CharField"
+            },
+            {
+                "name": "Colour_Code",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Sub_Group_Item_Master_Model",
+        "table_name": "All_Masters_sub_group_item_master_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Main_Group",
+                "type": "CharField"
+            },
+            {
+                "name": "Sub_Group",
+                "type": "CharField"
+            },
+            {
+                "name": "Prefix",
+                "type": "CharField"
+            },
+            {
+                "name": "Name",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Qty_Packing_Model",
+        "table_name": "All_Masters_qty_packing_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "EnterUnit_Name",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Supplier_Customer",
+        "table_name": "All_Masters_supplier_customer",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Type",
+                "type": "CharField"
+            },
+            {
+                "name": "Name",
+                "type": "CharField"
+            },
+            {
+                "name": "Address_Line_1",
+                "type": "CharField"
+            },
+            {
+                "name": "Region",
+                "type": "CharField"
+            },
+            {
+                "name": "PAN_NO",
+                "type": "CharField"
+            },
+            {
+                "name": "PAN_Type",
+                "type": "CharField"
+            },
+            {
+                "name": "State_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "GST_Tax_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Email_Id",
+                "type": "CharField"
+            },
+            {
+                "name": "Contact_No",
+                "type": "CharField"
+            },
+            {
+                "name": "TCS",
+                "type": "CharField"
+            },
+            {
+                "name": "Insurance_Policy_No",
+                "type": "CharField"
+            },
+            {
+                "name": "Subcon_Challan",
+                "type": "CharField"
+            },
+            {
+                "name": "GL",
+                "type": "CharField"
+            },
+            {
+                "name": "Code_No",
+                "type": "CharField"
+            },
+            {
+                "name": "Payment_Term",
+                "type": "CharField"
+            },
+            {
+                "name": "Country",
+                "type": "CharField"
+            },
+            {
+                "name": "Currency",
+                "type": "CharField"
+            },
+            {
+                "name": "Pin_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "City",
+                "type": "CharField"
+            },
+            {
+                "name": "TDS_Rate",
+                "type": "CharField"
+            },
+            {
+                "name": "GST_No",
+                "type": "CharField"
+            },
+            {
+                "name": "GST_No2",
+                "type": "CharField"
+            },
+            {
+                "name": "Invoice_Type",
+                "type": "CharField"
+            },
+            {
+                "name": "CIN_No",
+                "type": "CharField"
+            },
+            {
+                "name": "Website",
+                "type": "CharField"
+            },
+            {
+                "name": "Incoterms",
+                "type": "CharField"
+            },
+            {
+                "name": "Insurance_Policy_Expiry_Date",
+                "type": "CharField"
+            },
+            {
+                "name": "VAT_TIN",
+                "type": "CharField"
+            },
+            {
+                "name": "Montly_Sale",
+                "type": "CharField"
+            },
+            {
+                "name": "Sector",
+                "type": "CharField"
+            },
+            {
+                "name": "Group",
+                "type": "CharField"
+            },
+            {
+                "name": "Distance",
+                "type": "CharField"
+            },
+            {
+                "name": "Vendor_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Legal_Name_GST",
+                "type": "CharField"
+            },
+            {
+                "name": "Cust_Short_Name",
+                "type": "CharField"
+            },
+            {
+                "name": "MSME_Type",
+                "type": "CharField"
+            },
+            {
+                "name": "MSME_No",
+                "type": "CharField"
+            },
+            {
+                "name": "LUT_No",
+                "type": "CharField"
+            },
+            {
+                "name": "ISO",
+                "type": "CharField"
+            },
+            {
+                "name": "QMSC_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "QMSC_Date",
+                "type": "CharField"
+            },
+            {
+                "name": "Active",
+                "type": "CharField"
+            },
+            {
+                "name": "Std_Packing",
+                "type": "CharField"
+            },
+            {
+                "name": "Old_ERP_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Delivery_Lead_Time",
+                "type": "CharField"
+            },
+            {
+                "name": "EORI_No",
+                "type": "CharField"
+            },
+            {
+                "name": "Montly_Purchase",
+                "type": "CharField"
+            },
+            {
+                "name": "Discount_Per",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Customer",
+        "table_name": "All_Masters_customer",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "name",
+                "type": "CharField"
+            },
+            {
+                "name": "code",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Supplier",
+        "table_name": "All_Masters_supplier",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "name",
+                "type": "CharField"
+            },
+            {
+                "name": "code",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "JobWork",
+        "table_name": "All_Masters_jobwork",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "name",
+                "type": "CharField"
+            },
+            {
+                "name": "code",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "CSJW",
+        "table_name": "All_Masters_csjw",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "name",
+                "type": "CharField"
+            },
+            {
+                "name": "code",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Type_Model",
+        "table_name": "All_Masters_type_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Prefix",
+                "type": "CharField"
+            },
+            {
+                "name": "Category_Name",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Region_Model",
+        "table_name": "All_Masters_region_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "RegionCode",
+                "type": "CharField"
+            },
+            {
+                "name": "RegionName",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "StateCode_Model",
+        "table_name": "All_Masters_statecode_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "StateName",
+                "type": "CharField"
+            },
+            {
+                "name": "State_No_Numeric",
+                "type": "CharField"
+            },
+            {
+                "name": "State_Code_Alpha",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "PaymentTerm_Model",
+        "table_name": "All_Masters_paymentterm_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Days",
+                "type": "IntegerField"
+            }
+        ]
+    },
+    {
+        "model_name": "Country_Model",
+        "table_name": "All_Masters_country_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Country",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Currency_Model",
+        "table_name": "All_Masters_currency_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Symbol",
+                "type": "CharField"
+            },
+            {
+                "name": "Description",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "City_Model",
+        "table_name": "All_Masters_city_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "CityName",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Sector_Model",
+        "table_name": "All_Masters_sector_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Sector_Prefix",
+                "type": "CharField"
+            },
+            {
+                "name": "SectorName",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Group_Model",
+        "table_name": "All_Masters_group_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Prefix",
+                "type": "CharField"
+            },
+            {
+                "name": "Group",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "QMSC_Code_Model",
+        "table_name": "All_Masters_qmsc_code_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "QMSC_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "QMSC_Code_Desc",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "SupplierType",
+        "table_name": "All_Masters_suppliertype",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "name",
+                "type": "CharField"
+            },
+            {
+                "name": "code",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "CustomerType",
+        "table_name": "All_Masters_customertype",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "name",
+                "type": "CharField"
+            },
+            {
+                "name": "code",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "JobworkType",
+        "table_name": "All_Masters_jobworktype",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "name",
+                "type": "CharField"
+            },
+            {
+                "name": "code",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "CSJWType",
+        "table_name": "All_Masters_csjwtype",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "name",
+                "type": "CharField"
+            },
+            {
+                "name": "code",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Item_Cross_Model",
+        "table_name": "All_Masters_item_cross_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "ItemName",
+                "type": "CharField"
+            },
+            {
+                "name": "Cust_Supp_Name",
+                "type": "CharField"
+            },
+            {
+                "name": "Cross_Ref_Item_No",
+                "type": "CharField"
+            },
+            {
+                "name": "Cross_Ref_Item_Desc",
+                "type": "CharField"
+            },
+            {
+                "name": "Remark",
+                "type": "CharField"
+            },
+            {
+                "name": "Model",
+                "type": "CharField"
+            },
+            {
+                "name": "ModelNo",
+                "type": "CharField"
+            },
+            {
+                "name": "DrawingNo",
+                "type": "CharField"
+            },
+            {
+                "name": "RevNo",
+                "type": "CharField"
+            },
+            {
+                "name": "Min_Order_Qty",
+                "type": "CharField"
+            },
+            {
+                "name": "Packing_Qty",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Supplier_Item_Model",
+        "table_name": "All_Masters_supplier_item_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Cust_Supp_Name",
+                "type": "CharField"
+            },
+            {
+                "name": "Main_Group",
+                "type": "CharField"
+            },
+            {
+                "name": "ItemName",
+                "type": "CharField"
+            },
+            {
+                "name": "Rate",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Item_VA_Rate_Model",
+        "table_name": "All_Masters_item_va_rate_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Cust_Supp_Name",
+                "type": "CharField"
+            },
+            {
+                "name": "ItemName",
+                "type": "CharField"
+            },
+            {
+                "name": "VARate1",
+                "type": "CharField"
+            },
+            {
+                "name": "VARate2",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Work_Center_Model",
+        "table_name": "All_Masters_work_center_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Plant",
+                "type": "CharField"
+            },
+            {
+                "name": "Category",
+                "type": "CharField"
+            },
+            {
+                "name": "WorkCenterCode",
+                "type": "CharField"
+            },
+            {
+                "name": "WorkCenterName",
+                "type": "CharField"
+            },
+            {
+                "name": "WorkCenterType",
+                "type": "CharField"
+            },
+            {
+                "name": "Mhr_Rate",
+                "type": "CharField"
+            },
+            {
+                "name": "Electricity",
+                "type": "CharField"
+            },
+            {
+                "name": "PPM_SPM",
+                "type": "CharField"
+            },
+            {
+                "name": "PPM",
+                "type": "CharField"
+            },
+            {
+                "name": "BatchQty",
+                "type": "CharField"
+            },
+            {
+                "name": "Oil",
+                "type": "CharField"
+            },
+            {
+                "name": "Proud_Hours",
+                "type": "CharField"
+            },
+            {
+                "name": "Daily_Running_Hr",
+                "type": "CharField"
+            },
+            {
+                "name": "Operator",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Machine_Work_Center_Group_Model",
+        "table_name": "All_Masters_machine_work_center_group_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "EnterType",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "WorkCenterTypeGroup_Model",
+        "table_name": "All_Masters_workcentertypegroup_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "TypeGroup",
+                "type": "CharField"
+            },
+            {
+                "name": "Prod_Wt",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Cycle_Time_Master_Model",
+        "table_name": "All_Masters_cycle_time_master_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "part_no",
+                "type": "CharField"
+            },
+            {
+                "name": "part_desc",
+                "type": "CharField"
+            },
+            {
+                "name": "part_code",
+                "type": "CharField"
+            },
+            {
+                "name": "Plant",
+                "type": "CharField"
+            },
+            {
+                "name": "PartCode",
+                "type": "CharField"
+            },
+            {
+                "name": "MachineType",
+                "type": "CharField"
+            },
+            {
+                "name": "Machine",
+                "type": "CharField"
+            },
+            {
+                "name": "OPTime",
+                "type": "CharField"
+            },
+            {
+                "name": "Load_Unload_Time",
+                "type": "CharField"
+            },
+            {
+                "name": "MO_Time",
+                "type": "CharField"
+            },
+            {
+                "name": "Total_Time",
+                "type": "CharField"
+            },
+            {
+                "name": "Time_in_Minutes",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Shift_Master_Model",
+        "table_name": "All_Masters_shift_master_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Plant",
+                "type": "CharField"
+            },
+            {
+                "name": "Shift_Name",
+                "type": "CharField"
+            },
+            {
+                "name": "Shift_Prefix",
+                "type": "CharField"
+            },
+            {
+                "name": "Shift_From",
+                "type": "CharField"
+            },
+            {
+                "name": "Shift_Till",
+                "type": "CharField"
+            },
+            {
+                "name": "Break_Name",
+                "type": "CharField"
+            },
+            {
+                "name": "Break_Till",
+                "type": "CharField"
+            },
+            {
+                "name": "Break_Time",
+                "type": "CharField"
+            },
+            {
+                "name": "Total_Hours",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Add_New_Operator_Model",
+        "table_name": "All_Masters_add_new_operator_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Department",
+                "type": "CharField"
+            },
+            {
+                "name": "Name",
+                "type": "CharField"
+            },
+            {
+                "name": "Address",
+                "type": "CharField"
+            },
+            {
+                "name": "Contact_No",
+                "type": "CharField"
+            },
+            {
+                "name": "Birth_Date",
+                "type": "CharField"
+            },
+            {
+                "name": "Salary",
+                "type": "CharField"
+            },
+            {
+                "name": "Date_Of_Leaving",
+                "type": "CharField"
+            },
+            {
+                "name": "Aadhar_No",
+                "type": "CharField"
+            },
+            {
+                "name": "Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Designation",
+                "type": "CharField"
+            },
+            {
+                "name": "CorrespondingAddress",
+                "type": "CharField"
+            },
+            {
+                "name": "Type",
+                "type": "CharField"
+            },
+            {
+                "name": "Joining_Sal_Date",
+                "type": "CharField"
+            },
+            {
+                "name": "Contractor",
+                "type": "CharField"
+            },
+            {
+                "name": "DailyWorkHours",
+                "type": "CharField"
+            },
+            {
+                "name": "PanNo",
+                "type": "CharField"
+            },
+            {
+                "name": "BankName",
+                "type": "CharField"
+            },
+            {
+                "name": "BankAccountNo",
+                "type": "CharField"
+            },
+            {
+                "name": "BankIFSC_Code",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Department_Master_Model",
+        "table_name": "All_Masters_department_master_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "SelectCategory",
+                "type": "CharField"
+            },
+            {
+                "name": "EnterDeptName",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Department_Category_Master_Model",
+        "table_name": "All_Masters_department_category_master_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "CategoryName",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Designation_Api_Model",
+        "table_name": "All_Masters_designation_api_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "EnterType",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Contractor_Api_Model",
+        "table_name": "All_Masters_contractor_api_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Plant",
+                "type": "CharField"
+            },
+            {
+                "name": "ContractorName",
+                "type": "CharField"
+            },
+            {
+                "name": "ContactNo",
+                "type": "CharField"
+            },
+            {
+                "name": "GstNo",
+                "type": "CharField"
+            },
+            {
+                "name": "NatureOfService",
+                "type": "CharField"
+            },
+            {
+                "name": "Email",
+                "type": "CharField"
+            },
+            {
+                "name": "RefCode",
+                "type": "CharField"
+            },
+            {
+                "name": "Address",
+                "type": "CharField"
+            },
+            {
+                "name": "PanNo",
+                "type": "CharField"
+            },
+            {
+                "name": "Tds",
+                "type": "CharField"
+            },
+            {
+                "name": "FirName",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Unit_Conversion_Model",
+        "table_name": "All_Masters_unit_conversion_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "SubGroup",
+                "type": "CharField"
+            },
+            {
+                "name": "Item",
+                "type": "CharField"
+            },
+            {
+                "name": "Unit",
+                "type": "CharField"
+            },
+            {
+                "name": "StockQty",
+                "type": "CharField"
+            },
+            {
+                "name": "StockUnit",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Contractor_Master_Model",
+        "table_name": "All_Masters_contractor_master_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Plant",
+                "type": "CharField"
+            },
+            {
+                "name": "ContractorName",
+                "type": "CharField"
+            },
+            {
+                "name": "ContactNo",
+                "type": "CharField"
+            },
+            {
+                "name": "GstNo",
+                "type": "CharField"
+            },
+            {
+                "name": "NatureOfService",
+                "type": "CharField"
+            },
+            {
+                "name": "Email",
+                "type": "CharField"
+            },
+            {
+                "name": "RefCode",
+                "type": "CharField"
+            },
+            {
+                "name": "Address",
+                "type": "CharField"
+            },
+            {
+                "name": "PanNo",
+                "type": "CharField"
+            },
+            {
+                "name": "Tds",
+                "type": "CharField"
+            },
+            {
+                "name": "FirName",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Cost_Center_Model",
+        "table_name": "All_Masters_cost_center_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Category_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Cost_Center_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Cost_Center_Desc",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Cost_Center_Master_Add_New_Model",
+        "table_name": "All_Masters_cost_center_master_add_new_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Category_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Cost_Center_Desc",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Add_Price_List_Model",
+        "table_name": "All_Masters_add_price_list_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Select_Customer",
+                "type": "CharField"
+            },
+            {
+                "name": "Select_Address",
+                "type": "CharField"
+            },
+            {
+                "name": "Price_List_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Price_List_Name",
+                "type": "CharField"
+            },
+            {
+                "name": "Effective_From_Date",
+                "type": "DateField"
+            }
+        ]
+    },
+    {
+        "model_name": "Price_List_Entry_Model",
+        "table_name": "All_Masters_price_list_entry_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Qty",
+                "type": "CharField"
+            },
+            {
+                "name": "Rate",
+                "type": "CharField"
+            },
+            {
+                "name": "Disk",
+                "type": "CharField"
+            },
+            {
+                "name": "Weff_Date",
+                "type": "DateField"
+            },
+            {
+                "name": "Po_No",
+                "type": "CharField"
+            },
+            {
+                "name": "Po_Date",
+                "type": "DateField"
+            },
+            {
+                "name": "Amd_No",
+                "type": "CharField"
+            },
+            {
+                "name": "Amd_Date",
+                "type": "DateField"
+            },
+            {
+                "name": "Po_Line_No",
+                "type": "CharField"
+            },
+            {
+                "name": "Po_Type",
+                "type": "CharField"
+            },
+            {
+                "name": "Cust_Eff_Date",
+                "type": "DateField"
+            },
+            {
+                "name": "Remark",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Production_Department_Model",
+        "table_name": "All_Masters_production_department_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Department_Name",
+                "type": "CharField"
+            },
+            {
+                "name": "Short_Name",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Operation_Master_Model",
+        "table_name": "All_Masters_operation_master_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Std_Otp",
+                "type": "CharField"
+            },
+            {
+                "name": "Operation_Name",
+                "type": "CharField"
+            },
+            {
+                "name": "Prefix",
+                "type": "CharField"
+            },
+            {
+                "name": "Mhr_Rate",
+                "type": "CharField"
+            },
+            {
+                "name": "BomQc",
+                "type": "CharField"
+            },
+            {
+                "name": "ProductionDept",
+                "type": "CharField"
+            },
+            {
+                "name": "MachineType",
+                "type": "CharField"
+            },
+            {
+                "name": "Production_Cycle_Time",
+                "type": "CharField"
+            },
+            {
+                "name": "Stop_Mc_Booking",
+                "type": "CharField"
+            },
+            {
+                "name": "Per_Day_Prod_Qty",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Std_Routing_Model",
+        "table_name": "All_Masters_std_routing_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Std_Routing_No",
+                "type": "CharField"
+            },
+            {
+                "name": "Op_No",
+                "type": "CharField"
+            },
+            {
+                "name": "Op_Name",
+                "type": "CharField"
+            },
+            {
+                "name": "Part_Type",
+                "type": "CharField"
+            },
+            {
+                "name": "Wip_Wt",
+                "type": "CharField"
+            },
+            {
+                "name": "Op_Type",
+                "type": "CharField"
+            },
+            {
+                "name": "QC",
+                "type": "CharField"
+            },
+            {
+                "name": "Ass_Prod",
+                "type": "CharField"
+            },
+            {
+                "name": "Part_Code",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Bom_Item_Group_Model",
+        "table_name": "All_Masters_bom_item_group_model",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "Bom_Item_Group",
+                "type": "CharField"
+            },
+            {
+                "name": "Item",
+                "type": "CharField"
+            },
+            {
+                "name": "Qty",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Tool",
+        "table_name": "All_Masters_tool",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "name",
+                "type": "CharField"
+            },
+            {
+                "name": "code",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "GSTNumber",
+        "table_name": "All_Masters_gstnumber",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "gst_number",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Item",
+        "table_name": "All_Masters_item",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "type",
+                "type": "CharField"
+            },
+            {
+                "name": "Name",
+                "type": "CharField"
+            },
+            {
+                "name": "Address_Line_1",
+                "type": "CharField"
+            },
+            {
+                "name": "Region",
+                "type": "CharField"
+            },
+            {
+                "name": "PAN_NO",
+                "type": "CharField"
+            },
+            {
+                "name": "PAN_Type",
+                "type": "CharField"
+            },
+            {
+                "name": "State_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "GST_Tax_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Email_Id",
+                "type": "CharField"
+            },
+            {
+                "name": "Contact_No",
+                "type": "CharField"
+            },
+            {
+                "name": "TCS",
+                "type": "CharField"
+            },
+            {
+                "name": "Insurance_Policy_No",
+                "type": "CharField"
+            },
+            {
+                "name": "Subcon_Challan",
+                "type": "CharField"
+            },
+            {
+                "name": "GL",
+                "type": "CharField"
+            },
+            {
+                "name": "number",
+                "type": "CharField"
+            },
+            {
+                "name": "Payment_Term",
+                "type": "CharField"
+            },
+            {
+                "name": "Country",
+                "type": "CharField"
+            },
+            {
+                "name": "Currency",
+                "type": "CharField"
+            },
+            {
+                "name": "Pin_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "City",
+                "type": "CharField"
+            },
+            {
+                "name": "TDS_Rate",
+                "type": "CharField"
+            },
+            {
+                "name": "GST_No",
+                "type": "CharField"
+            },
+            {
+                "name": "GST_No2",
+                "type": "CharField"
+            },
+            {
+                "name": "Invoice_Type",
+                "type": "CharField"
+            },
+            {
+                "name": "CIN_No",
+                "type": "CharField"
+            },
+            {
+                "name": "Website",
+                "type": "CharField"
+            },
+            {
+                "name": "Incoterms",
+                "type": "CharField"
+            },
+            {
+                "name": "Insurance_Policy_Expiry_Date",
+                "type": "CharField"
+            },
+            {
+                "name": "VAT_TIN",
+                "type": "CharField"
+            },
+            {
+                "name": "Montly_Sale",
+                "type": "CharField"
+            },
+            {
+                "name": "Sector",
+                "type": "CharField"
+            },
+            {
+                "name": "Group",
+                "type": "CharField"
+            },
+            {
+                "name": "Distance",
+                "type": "CharField"
+            },
+            {
+                "name": "Vendor_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Legal_Name_GST",
+                "type": "CharField"
+            },
+            {
+                "name": "Cust_Short_Name",
+                "type": "CharField"
+            },
+            {
+                "name": "MSME_Type",
+                "type": "CharField"
+            },
+            {
+                "name": "MSME_No",
+                "type": "CharField"
+            },
+            {
+                "name": "LUT_No",
+                "type": "CharField"
+            },
+            {
+                "name": "ISO",
+                "type": "CharField"
+            },
+            {
+                "name": "QMSC_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "QMSC_Date",
+                "type": "CharField"
+            },
+            {
+                "name": "Active",
+                "type": "CharField"
+            },
+            {
+                "name": "Std_Packing",
+                "type": "CharField"
+            },
+            {
+                "name": "Old_ERP_Code",
+                "type": "CharField"
+            },
+            {
+                "name": "Delivery_Lead_Time",
+                "type": "CharField"
+            },
+            {
+                "name": "EORI_No",
+                "type": "CharField"
+            },
+            {
+                "name": "Montly_Purchase",
+                "type": "CharField"
+            },
+            {
+                "name": "Discount_Per",
+                "type": "CharField"
+            },
+            {
+                "name": "created_by",
+                "type": "ForeignKey"
+            },
+            {
+                "name": "is_verified",
+                "type": "BooleanField"
+            }
+        ]
+    },
+    {
+        "model_name": "Buyer_Contact",
+        "table_name": "All_Masters_buyer_contact",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "item",
+                "type": "ForeignKey"
+            },
+            {
+                "name": "Person_Name",
+                "type": "CharField"
+            },
+            {
+                "name": "Contact_No",
+                "type": "CharField"
+            },
+            {
+                "name": "Email",
+                "type": "CharField"
+            },
+            {
+                "name": "Department",
+                "type": "CharField"
+            },
+            {
+                "name": "Designation",
+                "type": "CharField"
+            },
+            {
+                "name": "Birth_Date",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "Bank_Details",
+        "table_name": "All_Masters_bank_details",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "item",
+                "type": "ForeignKey"
+            },
+            {
+                "name": "Account_Holder_name",
+                "type": "CharField"
+            },
+            {
+                "name": "Bank_Name",
+                "type": "CharField"
+            },
+            {
+                "name": "Branch_Name",
+                "type": "CharField"
+            },
+            {
+                "name": "Bank_Account",
+                "type": "CharField"
+            },
+            {
+                "name": "IFSC_Code",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "BOMItem",
+        "table_name": "All_Masters_bomitem",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "item",
+                "type": "ForeignKey"
+            },
+            {
+                "name": "OPNo",
+                "type": "CharField"
+            },
+            {
+                "name": "PartCode",
+                "type": "CharField"
+            },
+            {
+                "name": "BOMPartType",
+                "type": "CharField"
+            },
+            {
+                "name": "BomPartCode",
+                "type": "CharField"
+            },
+            {
+                "name": "QtyKg",
+                "type": "CharField"
+            },
+            {
+                "name": "ScrapCode",
+                "type": "CharField"
+            },
+            {
+                "name": "ScracpQty",
+                "type": "CharField"
+            },
+            {
+                "name": "QC",
+                "type": "BooleanField"
+            },
+            {
+                "name": "AssProd",
+                "type": "CharField"
+            },
+            {
+                "name": "ProdQty",
+                "type": "CharField"
+            },
+            {
+                "name": "WipWt",
+                "type": "CharField"
+            },
+            {
+                "name": "WipRate",
+                "type": "CharField"
+            },
+            {
+                "name": "PieceRate",
+                "type": "CharField"
+            },
+            {
+                "name": "OPRate",
+                "type": "CharField"
+            },
+            {
+                "name": "Operation",
+                "type": "CharField"
+            },
+            {
+                "name": "BomPartDesc",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "BOM_ItemPartMaster",
+        "table_name": "All_Masters_bom_itempartmaster",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "item",
+                "type": "ForeignKey"
+            },
+            {
+                "name": "Operation",
+                "type": "CharField"
+            },
+            {
+                "name": "PartCode",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "PartCode",
+        "table_name": "All_Masters_partcode",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "name",
+                "type": "CharField"
+            },
+            {
+                "name": "prefix",
+                "type": "CharField"
+            },
+            {
+                "name": "part_code",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "ItemTransaction",
+        "table_name": "All_Masters_itemtransaction",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "supplier",
+                "type": "ForeignKey"
+            },
+            {
+                "name": "part_no",
+                "type": "CharField"
+            },
+            {
+                "name": "ItemDescription",
+                "type": "CharField"
+            },
+            {
+                "name": "ItemSize",
+                "type": "CharField"
+            },
+            {
+                "name": "Rate",
+                "type": "CharField"
+            },
+            {
+                "name": "Disc",
+                "type": "CharField"
+            },
+            {
+                "name": "Qty",
+                "type": "CharField"
+            },
+            {
+                "name": "Unit",
+                "type": "CharField"
+            },
+            {
+                "name": "Particular",
+                "type": "CharField"
+            },
+            {
+                "name": "MakeMillName",
+                "type": "CharField"
+            },
+            {
+                "name": "DeliveryDate",
+                "type": "DateField"
+            },
+            {
+                "name": "PartCode",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "ItemTransaction2",
+        "table_name": "All_Masters_itemtransaction2",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "supplier",
+                "type": "ForeignKey"
+            },
+            {
+                "name": "part_no",
+                "type": "CharField"
+            },
+            {
+                "name": "ItemDescription",
+                "type": "CharField"
+            },
+            {
+                "name": "PartCode",
+                "type": "CharField"
+            },
+            {
+                "name": "Out",
+                "type": "DecimalField"
+            },
+            {
+                "name": "Inn",
+                "type": "DecimalField"
+            },
+            {
+                "name": "Rate",
+                "type": "DecimalField"
+            },
+            {
+                "name": "RType",
+                "type": "CharField"
+            },
+            {
+                "name": "Disc",
+                "type": "DecimalField"
+            },
+            {
+                "name": "PoQty",
+                "type": "DecimalField"
+            },
+            {
+                "name": "Unit",
+                "type": "CharField"
+            },
+            {
+                "name": "ParticularProcess",
+                "type": "CharField"
+            }
+        ]
+    },
+    {
+        "model_name": "ToolManagement",
+        "table_name": "All_Masters_toolmanagement",
+        "fields": [
+            {
+                "name": "id",
+                "type": "BigAutoField"
+            },
+            {
+                "name": "bom_item",
+                "type": "ForeignKey"
+            },
+            {
+                "name": "tool_item",
+                "type": "CharField"
+            },
+            {
+                "name": "tool_life",
+                "type": "CharField"
+            },
+            {
+                "name": "no_of_resharpening",
+                "type": "CharField"
+            },
+            {
+                "name": "total",
+                "type": "CharField"
+            }
+        ]
+    }
+]
