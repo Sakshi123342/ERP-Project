@@ -1,2 +1,864 @@
----All Masters---
-1.show the supplier where name is PADMAVATI"
+Chatbot Questions						
+1. Masters(customer/supplier/item/bom/Machine/Operator)						
+						
+   show all customers						
+   how many customers						
+   show all suppliers						
+   how many suppliers						
+   how many item master						
+   show all bom						
+   how many machines						
+   how many operators						
+   how many gst						
+   show all cycle time master						
+						
+Customer / Supplier						
+						
+show the supplier where name is "Shiv"						
+suppliers where name contains "shi"						
+get supplier 41						
+customers where city = "indore"						
+suppliers where region = "madhya pradesh"						
+suppliers where state code = "23"						
+suppliers where email id contains "gmail"						
+suppliers where contact no starts with "98"						
+suppliers where pan type = "company"						
+suppliers where address line 1 contains "rajwada"						
+suppliers where is verified = yes						
+suppliers where city = "indore" and name contains "shi"						
+how many suppliers where state code = "23"						
+count suppliers by state code						
+latest 5 suppliers						
+   suppliers where region = "madhya pradesh" and state code = "23"						
+show all suppliers order by name						
+first 10 customers						
+   count suppliers by region						
+suppliers where state code is not "23"						
+count suppliers where region = "madhya pradesh" by city 						
+   how many customers where city = "indore"						
+						
+Item Master (9)						
+						
+show all item master						
+get item master 5	ster 42					
+item master where part no = "<asli part no>"		t no = 'FGFG1001'				
+item master where name description contains "<asli word>"			ntains "TEST","TESTRM"	,"TESTRM"		
+item master where item group = "FG"						
+item master where main group = "<asli group>"		n group = "FG"				
+item master where rate > 100		<100				
+count item master by main group						
+average rate of item master						
+top 10 item master by rate						
+count item master by item group						
+item master where rate between 10 and 500						
+						
+BOM (5)						
+						
+bom where item = 5	item no = "RMRM1003" 		and item code 	TOLL		
+bom where part code = "<asli code>"		"DB2FGFG1002"				
+bom where operation = "<asli operation>"		"END PC"				
+bom where qty kg > 1						
+count bom by operation						
+bom where part code = "DB2FGFG1002" and operation = "END PC"						
+bom where BOMPARTTYPE ="RM"						
+bom where item = 42						
+total qty kg of bom by operation						
+highest qty kg of bom						
+						
+Machine (6)						
+						
+show all machines						
+machines where plant = "<asli plant>"		"produlink"				
+machines where work center code = "CNC" 		center code ="1001"		and work center type ="		e="TAPPLING"
+machines where work center name contains "<asli word>"			ains "CNC", "TEST"			
+machines where mhr rate > 500		te < 500				
+count machines by plant						
+highest mhr rate of machines						
+machines where category ="production" , "gernal"						
+machines where plant = "produlink" and category = "production"						
+top 5 machines by mhr rate		  				
+count machines by category						
+average mhr rate of machines						
+lowest mhr rate of machines						
+machines where mhr rate less than 500						
+machines where electricity <1		city <1				
+						
+Operator (5)						
+show all operators						
+operators where name contains "<asli word>"		 = "rahul"				
+operators where department = "<asli dept>"		tment= "production"				
+operators where designation = "<asli designation>"		nation = "supervisor"				
+count operators by department						
+operators where address = "indore"						
+operators where contact no  ="12345678"						
+operators where date of leaving = "2026-09-19"						
+operators where birth date ="2026-09-19"						
+operators where type="operator"						
+operators where designation = "supervisor" and department = "production						
+how many bom where operation = "END PC"						
+count operators by designation						
+operators where joining sal date between 2026-01-01 and 2026-12-31						
+operators where code ='2'						
+						
+Cycle Time Master (3)						
+						
+cycle time master where part desc="TEST"						
+cycle time master where part code ="FGD109"						
+cycle time master where plant="produlink"						
+cycle time master where part no = "<asli part no>"		re part no = "FGFG1009"				
+cycle time master where machine ="machine1"						
+cycle time master where machine = "<asli machine>"		re machine type = "machine 1"	"CNC"			
+count cycle time master by machine		 by total time 				
+count cycle time master by plant						
+						
+GST (4)						
+						
+gst wher hsn sac desc="smartphones"						
+gst where hsn sac code = "<asli code>"		e = "8479"				
+gst where igst = "18"						
+count gst by igst						
+show all gst 						
+						
+Contact aur Bank (4)			X			
+						
+buyer contacts where department = "<asli dept>"		department = "department"				
+buyer contacts where item = 41						
+bank details where bank name = "<asli bank>"		k name = "bank"				
+count bank details by bank name						
+buyer contacts where item = 41						
+bank details where item = 41						
+						
+Search / Filter						
+						
+   search "sharma" in customers						
+   search "steel" in suppliers						
+   find "bolt" in item master						
+   customers where name starts with "a"						
+   suppliers where name ends with "ltd"						
+   customers where name contains "tata"						
+   customers where name = "tata motors"						
+						
+Related						
+						
+   how many bom by item						
+   cycle time master by machine						
+   production entry by operator						
+   production entry by machine						
+						
+Advanced						
+						
+   which customer has the most invoices						
+which supplier has the most purchase orders						
+items that are not in any bom						
+machines with no production entry this month						
+kitne customers hain						
+suppliers dikhao						
+						
+						
+2.Purchase		(Indent / PO / Jobwork PO)				
+						
+Basic						
+   show all indent						
+how many indent						
+how many purchase orders						
+show all purchase orders						
+how many jobwork po						
+   list all jobwork po						
+   get purchase order 7						
+						
+						
+Date						
+purchase orders today						
+purchase orders this week						
+purchase orders this month						
+purchase orders last month						
+purchase orders last 7 days						
+how many indent this month						
+latest 10 purchase orders						
+						
+						
+Filter / Group						
+						
+purchase orders where status is approved						
+purchase orders where status is pending						
+purchase orders this month where status is approved						
+count purchase orders by status						
+count purchase orders by supplier						
+count jobwork po by status						
+total amount of purchase orders this month						
+top 5 purchase orders by amount						
+						
+Advanced						
+						
+pending purchase orders kitne hain						
+which supplier has the most purchase orders						
+supplier wise total po amount this month						
+purchase orders without grn						
+indent without purchase order						
+po vs grn this month						
+pichhle hafte ka total purchase order						
+latest purchase orders						
+pending po						
+approved po						
+today purchase						
+this month purchase						
+last month purchase						
+total purchase						
+total purchase amount						
+highest po amount						
+lowest po amount						
+purchase order details						
+top 10 purchase orders						
+latest 5 purchase orders						
+first 10 purchase orders						
+po value above 10000						
+po value below 5000						
+purchase orders by supplier						
+Show High Purchase Top Ten Item in All Month						
+count purchase orders by supplier						
+						
+3. Store (Gate Entry / GRN / MRN / Challan / Stock)						
+						
+Basic						
+						
+how many gate entry						
+how many purchase grn						
+how many grn						
+how many mrn						
+how many delivery challan						
+how many 57f4 inward challan						
+how many material issue challan						
+how many jobwrok inward challan						
+how many fg movement						
+show all opening stock rm						
+show all opening stock fg						
+						
+						
+Date						
+						
+gate entry today						
+grn today						
+grn this week						
+grn this month						
+mrn yesterday						
+delivery challan this week						
+latest 5 grn						
+last 5 gate entry						
+recent 10 mrn						
+						
+Filter / Group						
+						
+grn where status is pending						
+count grn by status						
+count grn by supplier						
+grn order by grn date desc						
+grn last 30 days where status is pending						
+count delivery challan by customer						
+						
+Stock						
+						
+show todays stock						
+current stock						
+stock of RM-101 (apna real item code)						
+total qty of rm stock						
+average qty of rm stock						
+highest qty of rm stock						
+lowest qty of rm stock						
+top 10 rm stock by qty						
+lowest 5 rm stock by qty						
+rm stock where qty > 100						
+rm stock where qty between 10 and 500						
+rm stock where qty above 100 and qty below 500						
+total qty of rm stock by item code						
+stock lot where qty > 100						
+stock transaction where qty < 10						
+opening stock rm						
+opening stock fg						
+low stock						
+items below minimum level						
+shortage						
+reorder						
+fg stock (not ready message aana chahiye)						
+wip stock (same)						
+						
+						
+Advanced						
+						
+which supplier has the most grn						
+items with zero stock						
+items above reorder level						
+items stock more than 1000						
+item wise stock vs minimum level						
+grn without purchase order						
+sabse zyada stock kis item ka hai						
+kaun se items minimum se kam hain						
+stock kam kaun sa hai						
+						
+4. Production / Maintenance						
+						
+Basic						
+how many work orders						
+list all work orders						
+get work order 3						
+how many production entry						
+how many rework entry						
+how many tool management						
+show all tool management						
+						
+Date						
+production entry today						
+production entry yesterday						
+production entry this week						
+production entry last 7 days						
+recent 5 production entry						
+rework entry this month						
+						
+Filter / Aggregate / Group						
+total qty of production entry this month						
+average qty of production entry						
+highest qty of production entry						
+count production entry by operator						
+count production entry by machine						
+count production entry by work order						
+count rework entry by reason						
+top 5 production entry by qty						
+						
+						
+Advanced						
+operator wise total production this month						
+machine wise production last 7 days						
+work order wise produced qty						
+which operator has the most rework						
+production vs target this month						
+work orders not completed						
+kal ka production entry						
+is hafte ka total production						
+						
+5. Quality						
+						
+Basic						
+show all inprocess qc						
+how many inprocess qc						
+how many sales return qc						
+						
+Date / Group						
+inprocess qc today						
+inprocess qc this month						
+sales return qc this month						
+count inprocess qc by status						
+count sales return qc by customer						
+						
+Advanced						
+rejected qty in inprocess qc this month						
+item wise rejection this month						
+operator wise rejection						
+which customer has the most sales return						
+						
+						
+6. Sales (Sales Order / Invoice / IRN)						
+						
+Basic						
+show all sales orders						
+how many sales orders						
+show all invoices						
+how many invoices						
+get sales order 7						
+get invoice 15						
+invoice #15						
+						
+Date						
+invoices today						
+invoices yesterday						
+invoices this week						
+invoices this month						
+invoices last month						
+invoices this year						
+invoices last 30 days						
+sales orders this week						
+sales orders last month						
+latest 10 invoices						
+latest 10 sales orders						
+invoices where invoice date between 2026-01-01 and 2026-01-31						
+						
+Filter / Search						
+invoices where invoice no = 101						
+invoices where invoice no is not 101						
+invoices where invoice no > 100 and invoice no < 200						
+invoices where buyer legal name contains "motors"						
+invoices where buyer legal name = "tata motors"						
+search "tata" in invoices						
+show all invoices order by invoice no desc						
+						
+Group						
+count invoices by buyer legal name						
+count invoices per buyer legal name						
+count invoices by buyer legal name this month						
+count sales orders by status						
+count sales orders by customer						
+						
+IRN	(HTML error)					
+irn summary						
+irn pending						
+irn pending this month						
+irn pending last month						
+irn generated today						
+irn generated this week						
+irn cancelled						
+irn cancelled this month						
+irn error						
+						
+Advanced						
+which customer has the most invoices						
+top 5 customers by invoice amount						
+customer wise total invoice amount						
+total sales this month customer wise						
+invoices of tata motors this month						
+sales orders without invoice						
+pending sales orders kitne hain						
+overdue invoices						
+is mahine kitne invoice bane						
+aaj ke invoices dikhao						
+5000 se upar ke invoices dikhao						
+sabse bada invoice kaun sa hai						
+tata motors ko kitne invoice gaye						
+						
+7. Planing						
+						
+Can You Show this month Schedule 						
+Can You Show this month Schedule Qty.						
+Can You Show Schedule Value						
+Todays Plan						
+Show High Material Sales						
+Show Remaining Schedule this month						
+Chatbot Questions						
+1. Masters(customer/supplier/item/bom/Machine/Operator)						
+						
+   show all customers						
+   how many customers						
+   show all suppliers						
+   how many suppliers						
+   how many item master						
+   show all bom						
+   how many machines						
+   how many operators						
+   how many gst						
+   show all cycle time master						
+						
+Customer / Supplier						
+						
+show the supplier where name is "Shiv"						
+suppliers where name contains "shi"						
+get supplier 41						
+customers where city = "indore"						
+suppliers where region = "madhya pradesh"						
+suppliers where state code = "23"						
+suppliers where email id contains "gmail"						
+suppliers where contact no starts with "98"						
+suppliers where pan type = "company"						
+suppliers where address line 1 contains "rajwada"						
+suppliers where is verified = yes						
+suppliers where city = "indore" and name contains "shi"						
+how many suppliers where state code = "23"						
+count suppliers by state code						
+latest 5 suppliers						
+   suppliers where region = "madhya pradesh" and state code = "23"						
+show all suppliers order by name						
+first 10 customers						
+   count suppliers by region						
+suppliers where state code is not "23"						
+count suppliers where region = "madhya pradesh" by city 						
+   how many customers where city = "indore"						
+						
+Item Master (9)						
+						
+show all item master						
+get item master 5	ster 42					
+item master where part no = "<asli part no>"		t no = 'FGFG1001'				
+item master where name description contains "<asli word>"			ntains "TEST","TESTRM"	,"TESTRM"		
+item master where item group = "FG"						
+item master where main group = "<asli group>"		n group = "FG"				
+item master where rate > 100		<100				
+count item master by main group						
+average rate of item master						
+top 10 item master by rate						
+count item master by item group						
+item master where rate between 10 and 500						
+						
+BOM (5)						
+						
+bom where item = 5	item no = "RMRM1003" 		and item code 	TOLL		
+bom where part code = "<asli code>"		"DB2FGFG1002"				
+bom where operation = "<asli operation>"		"END PC"				
+bom where qty kg > 1						
+count bom by operation						
+bom where part code = "DB2FGFG1002" and operation = "END PC"						
+bom where BOMPARTTYPE ="RM"						
+bom where item = 42						
+total qty kg of bom by operation						
+highest qty kg of bom						
+						
+Machine (6)						
+						
+show all machines						
+machines where plant = "<asli plant>"		"produlink"				
+machines where work center code = "CNC" 		center code ="1001"		and work center type ="		e="TAPPLING"
+machines where work center name contains "<asli word>"			ains "CNC", "TEST"			
+machines where mhr rate > 500		te < 500				
+count machines by plant						
+highest mhr rate of machines						
+machines where category ="production" , "gernal"						
+machines where plant = "produlink" and category = "production"						
+top 5 machines by mhr rate		  				
+count machines by category						
+average mhr rate of machines						
+lowest mhr rate of machines						
+machines where mhr rate less than 500						
+machines where electricity <1		city <1				
+						
+Operator (5)						
+show all operators						
+operators where name contains "<asli word>"		 = "rahul"				
+operators where department = "<asli dept>"		tment= "production"				
+operators where designation = "<asli designation>"		nation = "supervisor"				
+count operators by department						
+operators where address = "indore"						
+operators where contact no  ="12345678"						
+operators where date of leaving = "2026-09-19"						
+operators where birth date ="2026-09-19"						
+operators where type="operator"						
+operators where designation = "supervisor" and department = "production						
+how many bom where operation = "END PC"						
+count operators by designation						
+operators where joining sal date between 2026-01-01 and 2026-12-31						
+operators where code ='2'						
+						
+Cycle Time Master (3)						
+						
+cycle time master where part desc="TEST"						
+cycle time master where part code ="FGD109"						
+cycle time master where plant="produlink"						
+cycle time master where part no = "<asli part no>"		re part no = "FGFG1009"				
+cycle time master where machine ="machine1"						
+cycle time master where machine = "<asli machine>"		re machine type = "machine 1"	"CNC"			
+count cycle time master by machine		 by total time 				
+count cycle time master by plant						
+						
+GST (4)						
+						
+gst wher hsn sac desc="smartphones"						
+gst where hsn sac code = "<asli code>"		e = "8479"				
+gst where igst = "18"						
+count gst by igst						
+show all gst 						
+						
+Contact aur Bank (4)			X			
+						
+buyer contacts where department = "<asli dept>"		department = "department"				
+buyer contacts where item = 41						
+bank details where bank name = "<asli bank>"		k name = "bank"				
+count bank details by bank name						
+buyer contacts where item = 41						
+bank details where item = 41						
+						
+Search / Filter						
+						
+   search "sharma" in customers						
+   search "steel" in suppliers						
+   find "bolt" in item master						
+   customers where name starts with "a"						
+   suppliers where name ends with "ltd"						
+   customers where name contains "tata"						
+   customers where name = "tata motors"						
+						
+Related						
+						
+   how many bom by item						
+   cycle time master by machine						
+   production entry by operator						
+   production entry by machine						
+						
+Advanced						
+						
+   which customer has the most invoices						
+which supplier has the most purchase orders						
+items that are not in any bom						
+machines with no production entry this month						
+kitne customers hain						
+suppliers dikhao						
+						
+						
+2.Purchase		(Indent / PO / Jobwork PO)				
+						
+Basic						
+   show all indent						
+how many indent						
+how many purchase orders						
+show all purchase orders						
+how many jobwork po						
+   list all jobwork po						
+   get purchase order 7						
+						
+						
+Date						
+purchase orders today						
+purchase orders this week						
+purchase orders this month						
+purchase orders last month						
+purchase orders last 7 days						
+how many indent this month						
+latest 10 purchase orders						
+						
+						
+Filter / Group						
+						
+purchase orders where status is approved						
+purchase orders where status is pending						
+purchase orders this month where status is approved						
+count purchase orders by status						
+count purchase orders by supplier						
+count jobwork po by status						
+total amount of purchase orders this month						
+top 5 purchase orders by amount						
+						
+Advanced						
+						
+pending purchase orders kitne hain						
+which supplier has the most purchase orders						
+supplier wise total po amount this month						
+purchase orders without grn						
+indent without purchase order						
+po vs grn this month						
+pichhle hafte ka total purchase order						
+latest purchase orders						
+pending po						
+approved po						
+today purchase						
+this month purchase						
+last month purchase						
+total purchase						
+total purchase amount						
+highest po amount						
+lowest po amount						
+purchase order details						
+top 10 purchase orders						
+latest 5 purchase orders						
+first 10 purchase orders						
+po value above 10000						
+po value below 5000						
+purchase orders by supplier						
+Show High Purchase Top Ten Item in All Month						
+count purchase orders by supplier						
+						
+3. Store (Gate Entry / GRN / MRN / Challan / Stock)						
+						
+Basic						
+						
+how many gate entry						
+how many purchase grn						
+how many grn						
+how many mrn						
+how many delivery challan						
+how many 57f4 inward challan						
+how many material issue challan						
+how many jobwrok inward challan						
+how many fg movement						
+show all opening stock rm						
+show all opening stock fg						
+						
+						
+Date						
+						
+gate entry today						
+grn today						
+grn this week						
+grn this month						
+mrn yesterday						
+delivery challan this week						
+latest 5 grn						
+last 5 gate entry						
+recent 10 mrn						
+						
+Filter / Group						
+						
+grn where status is pending						
+count grn by status						
+count grn by supplier						
+grn order by grn date desc						
+grn last 30 days where status is pending						
+count delivery challan by customer						
+						
+Stock						
+						
+show todays stock						
+current stock						
+stock of RM-101 (apna real item code)						
+total qty of rm stock						
+average qty of rm stock						
+highest qty of rm stock						
+lowest qty of rm stock						
+top 10 rm stock by qty						
+lowest 5 rm stock by qty						
+rm stock where qty > 100						
+rm stock where qty between 10 and 500						
+rm stock where qty above 100 and qty below 500						
+total qty of rm stock by item code						
+stock lot where qty > 100						
+stock transaction where qty < 10						
+opening stock rm						
+opening stock fg						
+low stock						
+items below minimum level						
+shortage						
+reorder						
+fg stock (not ready message aana chahiye)						
+wip stock (same)						
+						
+						
+Advanced						
+						
+which supplier has the most grn						
+items with zero stock						
+items above reorder level						
+items stock more than 1000						
+item wise stock vs minimum level						
+grn without purchase order						
+sabse zyada stock kis item ka hai						
+kaun se items minimum se kam hain						
+stock kam kaun sa hai						
+						
+4. Production / Maintenance						
+						
+Basic						
+how many work orders						
+list all work orders						
+get work order 3						
+how many production entry						
+how many rework entry						
+how many tool management						
+show all tool management						
+						
+Date						
+production entry today						
+production entry yesterday						
+production entry this week						
+production entry last 7 days						
+recent 5 production entry						
+rework entry this month						
+						
+Filter / Aggregate / Group						
+total qty of production entry this month						
+average qty of production entry						
+highest qty of production entry						
+count production entry by operator						
+count production entry by machine						
+count production entry by work order						
+count rework entry by reason						
+top 5 production entry by qty						
+						
+						
+Advanced						
+operator wise total production this month						
+machine wise production last 7 days						
+work order wise produced qty						
+which operator has the most rework						
+production vs target this month						
+work orders not completed						
+kal ka production entry						
+is hafte ka total production						
+						
+5. Quality						
+						
+Basic						
+show all inprocess qc						
+how many inprocess qc						
+how many sales return qc						
+						
+Date / Group						
+inprocess qc today						
+inprocess qc this month						
+sales return qc this month						
+count inprocess qc by status						
+count sales return qc by customer						
+						
+Advanced						
+rejected qty in inprocess qc this month						
+item wise rejection this month						
+operator wise rejection						
+which customer has the most sales return						
+						
+						
+6. Sales (Sales Order / Invoice / IRN)						
+						
+Basic						
+show all sales orders						
+how many sales orders						
+show all invoices						
+how many invoices						
+get sales order 7						
+get invoice 15						
+invoice #15						
+						
+Date						
+invoices today						
+invoices yesterday						
+invoices this week						
+invoices this month						
+invoices last month						
+invoices this year						
+invoices last 30 days						
+sales orders this week						
+sales orders last month						
+latest 10 invoices						
+latest 10 sales orders						
+invoices where invoice date between 2026-01-01 and 2026-01-31						
+						
+Filter / Search						
+invoices where invoice no = 101						
+invoices where invoice no is not 101						
+invoices where invoice no > 100 and invoice no < 200						
+invoices where buyer legal name contains "motors"						
+invoices where buyer legal name = "tata motors"						
+search "tata" in invoices						
+show all invoices order by invoice no desc						
+						
+Group						
+count invoices by buyer legal name						
+count invoices per buyer legal name						
+count invoices by buyer legal name this month						
+count sales orders by status						
+count sales orders by customer						
+						
+IRN	(HTML error)					
+irn summary						
+irn pending						
+irn pending this month						
+irn pending last month						
+irn generated today						
+irn generated this week						
+irn cancelled						
+irn cancelled this month						
+irn error						
+						
+Advanced						
+which customer has the most invoices						
+top 5 customers by invoice amount						
+customer wise total invoice amount						
+total sales this month customer wise						
+invoices of tata motors this month						
+sales orders without invoice						
+pending sales orders kitne hain						
+overdue invoices						
+is mahine kitne invoice bane						
+aaj ke invoices dikhao						
+5000 se upar ke invoices dikhao						
+sabse bada invoice kaun sa hai						
+tata motors ko kitne invoice gaye						
+						
+7. Planing						
+						
+Can You Show this month Schedule 						
+Can You Show this month Schedule Qty.						
+Can You Show Schedule Value						
+Todays Plan						
+Show High Material Sales						
+Show Remaining Schedule this month						

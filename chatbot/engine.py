@@ -347,6 +347,10 @@ class ChatbotEngine:
     # ---------------------------------------------------------- public API
     def answer(self, question, user):
         try:
+            from . import custom_rules
+            res = custom_rules.answer_raw(question, user)
+            if res is not None:
+                return res
             from . import understand
             try:
                 res = understand.answer_free(self, question, user)

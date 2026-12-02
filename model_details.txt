@@ -1,0 +1,3371 @@
+﻿225 objects imported automatically (use -v 2 for details).
+
+
+MODEL: admin.LogEntry
+  id | AutoField | Related: -
+  action_time | DateTimeField | Related: -
+  user | ForeignKey | Related: auth.User
+  content_type | ForeignKey | Related: contenttypes.ContentType
+  object_id | TextField | Related: -
+  object_repr | CharField | Related: -
+  action_flag | PositiveSmallIntegerField | Related: -
+  change_message | TextField | Related: -
+
+MODEL: auth.Permission
+  id | AutoField | Related: -
+  name | CharField | Related: -
+  content_type | ForeignKey | Related: contenttypes.ContentType
+  codename | CharField | Related: -
+
+MODEL: auth.Group
+  id | AutoField | Related: -
+  name | CharField | Related: -
+
+MODEL: auth.User
+  id | AutoField | Related: -
+  password | CharField | Related: -
+  last_login | DateTimeField | Related: -
+  is_superuser | BooleanField | Related: -
+  username | CharField | Related: -
+  first_name | CharField | Related: -
+  last_name | CharField | Related: -
+  email | CharField | Related: -
+  is_staff | BooleanField | Related: -
+  is_active | BooleanField | Related: -
+  date_joined | DateTimeField | Related: -
+
+MODEL: contenttypes.ContentType
+  id | AutoField | Related: -
+  app_label | CharField | Related: -
+  model | CharField | Related: -
+
+MODEL: sessions.Session
+  session_key | CharField | Related: -
+  session_data | TextField | Related: -
+  expire_date | DateTimeField | Related: -
+
+MODEL: token_blacklist.OutstandingToken
+  id | BigAutoField | Related: -
+  user | ForeignKey | Related: auth.User
+  jti | CharField | Related: -
+  token | TextField | Related: -
+  created_at | DateTimeField | Related: -
+  expires_at | DateTimeField | Related: -
+
+MODEL: token_blacklist.BlacklistedToken
+  id | BigAutoField | Related: -
+  token | OneToOneField | Related: token_blacklist.OutstandingToken
+  blacklisted_at | DateTimeField | Related: -
+
+MODEL: authtoken.Token
+  key | CharField | Related: -
+  user | OneToOneField | Related: auth.User
+  created | DateTimeField | Related: -
+
+MODEL: authtoken.TokenProxy
+  key | CharField | Related: -
+  user | OneToOneField | Related: auth.User
+  created | DateTimeField | Related: -
+
+MODEL: Sales.outwardchallan
+  id | BigAutoField | Related: -
+  Plant | CharField | Related: -
+  Series | CharField | Related: -
+  Vendor | CharField | Related: -
+  challan_no | CharField | Related: -
+  challan_date | CharField | Related: -
+  challan_time | CharField | Related: -
+  DcNo | CharField | Related: -
+  transport_name | CharField | Related: -
+  vehicle_no | CharField | Related: -
+  estimated_value | CharField | Related: -
+  DcDate | CharField | Related: -
+  eway_bill_no | CharField | Related: -
+  eway_bill_date | CharField | Related: -
+  rev_charges | CharField | Related: -
+  rev_charges_amount | CharField | Related: -
+  eway_bill_qty | CharField | Related: -
+  remarknote | CharField | Related: -
+  ship_to_add_code | CharField | Related: -
+  challan_due_date | CharField | Related: -
+  SelectWorkOrder | CharField | Related: -
+  assessable_value | CharField | Related: -
+  cgst | DecimalField | Related: -
+  sgst | DecimalField | Related: -
+  igst | DecimalField | Related: -
+  grand_total | DecimalField | Related: -
+  lr_no | CharField | Related: -
+  lr_date | DateField | Related: -
+
+MODEL: Sales.ChallanCounter
+  id | BigAutoField | Related: -
+  last_number | IntegerField | Related: -
+
+MODEL: Sales.onwardchallan
+  id | BigAutoField | Related: -
+  challan_no | CharField | Related: -
+  challan_date | DateField | Related: -
+  challan_time | TimeField | Related: -
+  DC_no | CharField | Related: -
+  Transport_name | CharField | Related: -
+  vehical_no | CharField | Related: -
+  Estimated_value | CharField | Related: -
+  DC_date | DateField | Related: -
+  EWay_bill_no | CharField | Related: -
+  eway_bill_date | DateField | Related: -
+  rev_charges | CharField | Related: -
+  rec_ch_amt | CharField | Related: -
+  Eway_bill_Qty | CharField | Related: -
+  remarks | CharField | Related: -
+  plant | CharField | Related: -
+  series | CharField | Related: -
+  vender | CharField | Related: -
+
+MODEL: Sales.OnwardChallanItem
+  id | BigAutoField | Related: -
+  challan | ForeignKey | Related: Sales.onwardchallan
+  item_code | CharField | Related: -
+  type | CharField | Related: -
+  description | CharField | Related: -
+  store | CharField | Related: -
+  stock | CharField | Related: -
+  suppRefNo | CharField | Related: -
+  qtyNo | DecimalField | Related: -
+  qtyKg | DecimalField | Related: -
+  process | CharField | Related: -
+  pkg | CharField | Related: -
+  wRate | DecimalField | Related: -
+  wValue | DecimalField | Related: -
+
+MODEL: Sales.Store
+  id | BigAutoField | Related: -
+  name | CharField | Related: -
+  available_qty | DecimalField | Related: -
+
+MODEL: Sales.transportdetails
+  id | BigAutoField | Related: -
+  serial_no | IntegerField | Related: -
+  transport_name | CharField | Related: -
+  EWAY_bill_no | CharField | Related: -
+
+MODEL: Sales.vehicaldetails
+  id | BigAutoField | Related: -
+  serial_no | IntegerField | Related: -
+  customer | CharField | Related: -
+  vehical_no | CharField | Related: -
+
+MODEL: Sales.Invoice
+  id | BigAutoField | Related: -
+  invoice_no | CharField | Related: -
+  invoice_Date | DateField | Related: -
+  invoice_time | TimeField | Related: -
+  payment_Date | DateField | Related: -
+  note | TextField | Related: -
+  date_of_removal | DateField | Related: -
+  time | TimeField | Related: -
+  mode_of_trans | CharField | Related: -
+  freight | CharField | Related: -
+  vehical_no | CharField | Related: -
+  transporter | CharField | Related: -
+  bill_to | CharField | Related: -
+  ship_to | CharField | Related: -
+  addr_code | CharField | Related: -
+  l_r_gc_note | TextField | Related: -
+  place_of_supply | CharField | Related: -
+  Eway_bill_Date | DateField | Related: -
+  Eway_bill_no | CharField | Related: -
+  destenation_code | CharField | Related: -
+  note_remark | TextField | Related: -
+  d_c_no | CharField | Related: -
+  d_c_Date | DateField | Related: -
+  delivery_terms | TextField | Related: -
+
+MODEL: Sales.InvoiceItemdetails
+  id | BigAutoField | Related: -
+  invoice | ForeignKey | Related: Sales.Invoice
+  plant | CharField | Related: -
+  series | CharField | Related: -
+  invoice_type | CharField | Related: -
+  invoice_no | CharField | Related: -
+  customer | CharField | Related: -
+  po_no | CharField | Related: -
+  date | DateField | Related: -
+  stock | CharField | Related: -
+  part_code | CharField | Related: -
+  part_no | CharField | Related: -
+  description | CharField | Related: -
+  rate | CharField | Related: -
+  dis | DecimalField | Related: -
+  po_qty | CharField | Related: -
+  bal_qty | IntegerField | Related: -
+  inv_qty | IntegerField | Related: -
+  pkg_qty | IntegerField | Related: -
+  type_of_packing | CharField | Related: -
+  hsn_code | CharField | Related: -
+
+MODEL: Sales.GstdetailsInvoice
+  id | BigAutoField | Related: -
+  invoice | ForeignKey | Related: Sales.Invoice
+  base_value | IntegerField | Related: -
+  disc_amt | IntegerField | Related: -
+  rev_base_crg | IntegerField | Related: -
+  rev_charg_amt | IntegerField | Related: -
+  tcs | IntegerField | Related: -
+  assessble_value | IntegerField | Related: -
+  cgst | IntegerField | Related: -
+  sgst | IntegerField | Related: -
+  igst | IntegerField | Related: -
+  utgst | IntegerField | Related: -
+  cgst_amt | DecimalField | Related: -
+  sgst_amt | DecimalField | Related: -
+  igst_amt | DecimalField | Related: -
+  utgst_amt | DecimalField | Related: -
+  pack_fwrd | IntegerField | Related: -
+  transport_crg | IntegerField | Related: -
+  freight_crg | IntegerField | Related: -
+  other_crg | IntegerField | Related: -
+  grand_total | IntegerField | Related: -
+
+MODEL: Sales.NewSalesOrder
+  id | BigAutoField | Related: -
+  cust_date | DateField | Related: -
+  plant | CharField | Related: -
+  order_type | CharField | Related: -
+  customer | CharField | Related: -
+  cust_po | CharField | Related: -
+  pay_day | CharField | Related: -
+  pay_note | CharField | Related: -
+  valid_up | DateField | Related: -
+  file | FileField | Related: -
+  so_date | DateField | Related: -
+  so_no | CharField | Related: -
+  po_rec_date | DateField | Related: -
+  incoterms | CharField | Related: -
+  ship_to | CharField | Related: -
+  ship_to_add_code | CharField | Related: -
+  ccn_no | CharField | Related: -
+  delivery_date | DateField | Related: -
+  buyer_name | CharField | Related: -
+  packing | CharField | Related: -
+  shift | CharField | Related: -
+  plan_date | DateField | Related: -
+  l_c_no | CharField | Related: -
+  sales_person | CharField | Related: -
+  site_name | CharField | Related: -
+  project_name | CharField | Related: -
+  terms | CharField | Related: -
+
+MODEL: Sales.NewSalesItemdetails
+  id | BigAutoField | Related: -
+  newsaleoreder | ForeignKey | Related: Sales.NewSalesOrder
+  rev_no | CharField | Related: -
+  item_no | CharField | Related: -
+  item_code | CharField | Related: -
+  line_no | CharField | Related: -
+  pr_no | CharField | Related: -
+  item_description | CharField | Related: -
+  rate | CharField | Related: -
+  desc | CharField | Related: -
+  qty | CharField | Related: -
+  uom | CharField | Related: -
+  rm_type | CharField | Related: -
+  item_wt | CharField | Related: -
+  pkg_trans | CharField | Related: -
+  plan_date | DateField | Related: -
+  due_date | DateField | Related: -
+  type | CharField | Related: -
+  item_category | CharField | Related: -
+  remark | CharField | Related: -
+  hsn_code | CharField | Related: -
+  assessable_value | DecimalField | Related: -
+  subtotal | DecimalField | Related: -
+  cgst | DecimalField | Related: -
+  sgst | DecimalField | Related: -
+  igst | DecimalField | Related: -
+  utgst | DecimalField | Related: -
+  cgst_amt | DecimalField | Related: -
+  sgst_amt | DecimalField | Related: -
+  igst_amt | DecimalField | Related: -
+  utgst_amt | DecimalField | Related: -
+  gr_total | DecimalField | Related: -
+
+MODEL: Sales.DebitNote
+  id | BigAutoField | Related: -
+  type | CharField | Related: -
+  notetype | CharField | Related: -
+  debit_note_no | CharField | Related: -
+  debit_note_date | DateField | Related: -
+  party_name | CharField | Related: -
+  mode_of_transport | CharField | Related: -
+  lr_gc_note_no | CharField | Related: -
+  eway_bill_no | CharField | Related: -
+  eway_bill_date | DateField | Related: -
+  vehical_no | CharField | Related: -
+  traspoter | CharField | Related: -
+  po_no | CharField | Related: -
+  po_date | DateField | Related: -
+  invoice_no | CharField | Related: -
+  invoice_date | DateField | Related: -
+  remark | CharField | Related: -
+  is_service_dn | BooleanField | Related: -
+  created_at | DateTimeField | Related: -
+
+MODEL: Sales.DebitNoteIteam
+  id | BigAutoField | Related: -
+  debit_note | ForeignKey | Related: Sales.DebitNote
+  grn_no | CharField | Related: -
+  grn_date | DateField | Related: -
+  item_code | CharField | Related: -
+  item_description | CharField | Related: -
+  hsn_code | CharField | Related: -
+  grn_qty | DecimalField | Related: -
+  stock | DecimalField | Related: -
+  remark | CharField | Related: -
+  reason | CharField | Related: -
+  quantity | CharField | Related: -
+  unit | CharField | Related: -
+  Rate | DecimalField | Related: -
+  amount | DecimalField | Related: -
+  transport_charges | DecimalField | Related: -
+  subtotal | DecimalField | Related: -
+  cgst | DecimalField | Related: -
+  sgst | DecimalField | Related: -
+  igst | DecimalField | Related: -
+  utgst | DecimalField | Related: -
+  tcs | DecimalField | Related: -
+  tds_on_basic | BooleanField | Related: -
+  tds_on_grand_total | BooleanField | Related: -
+  grand_total | DecimalField | Related: -
+
+MODEL: Sales.Newgstsalesreturn
+  id | BigAutoField | Related: -
+  plant | CharField | Related: -
+  gate_entry_no | CharField | Related: -
+  series | CharField | Related: -
+  type | CharField | Related: -
+  sales_return_no | CharField | Related: -
+  sales_return_date | DateField | Related: -
+  cust_name | CharField | Related: -
+  invoice_challan_no | CharField | Related: -
+  invoice_challan_date | DateField | Related: -
+  transport_name | CharField | Related: -
+  Lr_no | CharField | Related: -
+  vehical_no | CharField | Related: -
+  remark | CharField | Related: -
+  for_e_invoice | CharField | Related: -
+  is_service | BooleanField | Related: -
+
+MODEL: Sales.NewgstsalesItemDetails
+  id | BigAutoField | Related: -
+  new_gst_sales | ForeignKey | Related: Sales.Newgstsalesreturn
+  inv_no | CharField | Related: -
+  inv_date | DateField | Related: -
+  item_code | CharField | Related: -
+  hsn_code | CharField | Related: -
+  rate | DecimalField | Related: -
+  discount | DecimalField | Related: -
+  total_amt | DecimalField | Related: -
+  inv_qty | DecimalField | Related: -
+  return_qty | DecimalField | Related: -
+  lot | CharField | Related: -
+  reason | CharField | Related: -
+  grir_no | CharField | Related: -
+  grir_date | DateField | Related: -
+  basic | DecimalField | Related: -
+  disc | DecimalField | Related: -
+  subtotal | DecimalField | Related: -
+  total_amount | DecimalField | Related: -
+  cgst | DecimalField | Related: -
+  sgst | DecimalField | Related: -
+  igst | DecimalField | Related: -
+  utgst | DecimalField | Related: -
+  cgst_amt | DecimalField | Related: -
+  sgst_amt | DecimalField | Related: -
+  igst_amt | DecimalField | Related: -
+  utgst_amt | DecimalField | Related: -
+  toc | DecimalField | Related: -
+  tsc | DecimalField | Related: -
+  grand_total | DecimalField | Related: -
+
+MODEL: Sales.SalesRateDiff
+  id | BigAutoField | Related: -
+  debit_note_no | CharField | Related: -
+  debit_note_date | DateField | Related: -
+  type | CharField | Related: -
+  subtotal | DecimalField | Related: -
+  dis_amount | DecimalField | Related: -
+  ass_amount | DecimalField | Related: -
+  cgst | DecimalField | Related: -
+  sgst | DecimalField | Related: -
+  igst | DecimalField | Related: -
+  utgst | DecimalField | Related: -
+  tcs | DecimalField | Related: -
+  cgst_amt | DecimalField | Related: -
+  sgst_amt | DecimalField | Related: -
+  igst_amt | DecimalField | Related: -
+  utgst_amt | DecimalField | Related: -
+  tcs_amt | DecimalField | Related: -
+  grand_total | DecimalField | Related: -
+  bill_to_add_code | CharField | Related: -
+  other_reference | TextField | Related: -
+  remark | TextField | Related: -
+  for_e_invoice | CharField | Related: -
+  is_service_invoice | BooleanField | Related: -
+
+MODEL: Sales.SalesRateDiffItem
+  id | BigAutoField | Related: -
+  salesdiff | ForeignKey | Related: Sales.SalesRateDiff
+  invoice_no | CharField | Related: -
+  item | CharField | Related: -
+  hsn_code | CharField | Related: -
+  qty | CharField | Related: -
+  old_rate | CharField | Related: -
+  new_rate | CharField | Related: -
+  dis | CharField | Related: -
+  diff | CharField | Related: -
+  diff_amt | CharField | Related: -
+  grir_no | CharField | Related: -
+  grir_date | DateField | Related: -
+  grir_qty | CharField | Related: -
+  line_no | CharField | Related: -
+  po_no | CharField | Related: -
+  date | DateField | Related: -
+  amd_no | CharField | Related: -
+  remark | TextField | Related: -
+
+MODEL: Sales.GSTJobworkInvoice
+  id | BigAutoField | Related: -
+  plant | CharField | Related: -
+  series | CharField | Related: -
+  type | CharField | Related: -
+  gst_type | CharField | Related: -
+  invoice_no | CharField | Related: -
+  invoice_time | TimeField | Related: -
+  invoice_date | DateField | Related: -
+  payment_date | DateField | Related: -
+  date_of_removal_of_goods | DateField | Related: -
+  time | TimeField | Related: -
+  mode_of_transport | CharField | Related: -
+  vehical_no | CharField | Related: -
+  transporter | CharField | Related: -
+  bill_to_cust | CharField | Related: -
+  addr_code | CharField | Related: -
+  place_of_supply | CharField | Related: -
+  ship_to_cust | CharField | Related: -
+  ship_to_addr_code | CharField | Related: -
+  lr_no | CharField | Related: -
+  vehical_time | TimeField | Related: -
+  vehical_out_time | TimeField | Related: -
+  dc_no | CharField | Related: -
+  remark | TextField | Related: -
+  bank | CharField | Related: -
+  dc_date | DateField | Related: -
+
+MODEL: Sales.GSTJobworkItemDetails
+  id | BigAutoField | Related: -
+  invoice | ForeignKey | Related: Sales.GSTJobworkInvoice
+  po_no | CharField | Related: -
+  line_pono | CharField | Related: -
+  line_podt | DateField | Related: -
+  item_no | CharField | Related: -
+  item_code | CharField | Related: -
+  description | CharField | Related: -
+  stock | CharField | Related: -
+  so_line_no | CharField | Related: -
+  jobwork_rate | DecimalField | Related: -
+  rate_type | CharField | Related: -
+  po_qty | CharField | Related: -
+  bal_qty | CharField | Related: -
+  invoice_qty_nos | CharField | Related: -
+  invoice_qty_kg | CharField | Related: -
+  itemwt | CharField | Related: -
+  pkg_qty | CharField | Related: -
+  pkg_desc | CharField | Related: -
+  ref | CharField | Related: -
+  material_rate | CharField | Related: -
+  hsn_code | CharField | Related: -
+
+MODEL: Sales.GSTJobworkGSTDetails
+  id | BigAutoField | Related: -
+  invoice | OneToOneField | Related: Sales.GSTJobworkInvoice
+  sub_total | DecimalField | Related: -
+  discount_per | CharField | Related: -
+  discount_amt | DecimalField | Related: -
+  assessable_value | DecimalField | Related: -
+  hsn_code | CharField | Related: -
+  cgst | CharField | Related: -
+  sgst | CharField | Related: -
+  igst | CharField | Related: -
+  tcs | CharField | Related: -
+  cgst_amt | DecimalField | Related: -
+  sgst_amt | DecimalField | Related: -
+  igst_amt | DecimalField | Related: -
+  tcs_amt | DecimalField | Related: -
+  e_invoice_type | CharField | Related: -
+  gr_total | CharField | Related: -
+
+MODEL: Sales.GSTJobworkRateDiff
+  id | BigAutoField | Related: -
+  debit_note_no | CharField | Related: -
+  debit_note_date | DateField | Related: -
+  customer | CharField | Related: -
+  sub_total | CharField | Related: -
+  hsn_code | CharField | Related: -
+  cgst | CharField | Related: -
+  sgst | CharField | Related: -
+  igst | CharField | Related: -
+  utgst | CharField | Related: -
+  cgst_amt | DecimalField | Related: -
+  sgst_amt | DecimalField | Related: -
+  igst_amt | DecimalField | Related: -
+  utgst_amt | DecimalField | Related: -
+  grand_total | CharField | Related: -
+  remark | TextField | Related: -
+  is_service_invoice | BooleanField | Related: -
+
+MODEL: Sales.GSTJobworkRatediffItem
+  id | BigAutoField | Related: -
+  rate_diff | ForeignKey | Related: Sales.GSTJobworkRateDiff
+  inv_no | CharField | Related: -
+  inv_date | DateField | Related: -
+  hsn_code | CharField | Related: -
+  qty | CharField | Related: -
+  old_rate | CharField | Related: -
+  new_rate | CharField | Related: -
+  diff | CharField | Related: -
+  diff_amt | CharField | Related: -
+  grir_no | CharField | Related: -
+  grir_date | DateField | Related: -
+
+MODEL: Sales.CustomerPoAmendment
+  id | BigAutoField | Related: -
+  series | CharField | Related: -
+  amd_no | CharField | Related: -
+  amd_date | DateField | Related: -
+  amd_type | CharField | Related: -
+  ref_no | CharField | Related: -
+  ref_date | DateField | Related: -
+  customer | CharField | Related: -
+  item_no | CharField | Related: -
+  item_code | CharField | Related: -
+  item_description | CharField | Related: -
+  old_rate | CharField | Related: -
+  old_qty | CharField | Related: -
+  new_rate | CharField | Related: -
+  new_qty | CharField | Related: -
+  eff_date | DateField | Related: -
+  remark | TextField | Related: -
+
+MODEL: Sales.CreditNote
+  id | BigAutoField | Related: -
+  plant | CharField | Related: -
+  series | CharField | Related: -
+  type | CharField | Related: -
+  sub_type | CharField | Related: -
+  credit_note_no | CharField | Related: -
+  credit_note_date | DateField | Related: -
+  party_name | CharField | Related: -
+  supp_Crdr_no | CharField | Related: -
+  supp_Crdr_date | DateField | Related: -
+  inv_no | CharField | Related: -
+  inv_date | DateField | Related: -
+  select_gl | CharField | Related: -
+  other_ref | CharField | Related: -
+  for_e_invoice | CharField | Related: -
+  remark | TextField | Related: -
+  is_service_invoice | BooleanField | Related: -
+  sub_total | DecimalField | Related: -
+  cgst | DecimalField | Related: -
+  sgst | DecimalField | Related: -
+  igst | DecimalField | Related: -
+  utgst | DecimalField | Related: -
+  tcs | DecimalField | Related: -
+  cgst_amt | DecimalField | Related: -
+  sgst_amt | DecimalField | Related: -
+  igst_amt | DecimalField | Related: -
+  urgst_amt | DecimalField | Related: -
+  tcs_amt | DecimalField | Related: -
+  grand_total | DecimalField | Related: -
+
+MODEL: Sales.CreadiNoteItemDetails
+  id | BigAutoField | Related: -
+  credit_note | ForeignKey | Related: Sales.CreditNote
+  grn_no | CharField | Related: -
+  grn_date | DateField | Related: -
+  item_code | CharField | Related: -
+  item_no | CharField | Related: -
+  item_description | CharField | Related: -
+  hsn_code | CharField | Related: -
+  rate | CharField | Related: -
+  quntity | CharField | Related: -
+  unit | CharField | Related: -
+  ammount | CharField | Related: -
+  reason | TextField | Related: -
+
+MODEL: Sales.NewProfomaInvoice
+  id | BigAutoField | Related: -
+  plant | CharField | Related: -
+  series | CharField | Related: -
+  type | CharField | Related: -
+  customer | CharField | Related: -
+  select_so | CharField | Related: -
+  tax_type | CharField | Related: -
+  invoice_no | CharField | Related: -
+  invoice_time | TimeField | Related: -
+  project_no | CharField | Related: -
+  bank_details | CharField | Related: -
+  select_initiator | CharField | Related: -
+  freight | CharField | Related: -
+  select_buyer | CharField | Related: -
+  buyer_oder_no | CharField | Related: -
+  order_date | DateField | Related: -
+  delivery_date | DateField | Related: -
+  vehical_no | CharField | Related: -
+  transporter_name | CharField | Related: -
+  destination | CharField | Related: -
+  payment_terms | CharField | Related: -
+  delivery_note | TextField | Related: -
+  rate_qty | DecimalField | Related: -
+  dis_amount | DecimalField | Related: -
+  basic_value | DecimalField | Related: -
+  assessable_value | DecimalField | Related: -
+  cgst | DecimalField | Related: -
+  sgst | DecimalField | Related: -
+  igst | DecimalField | Related: -
+  utgst | DecimalField | Related: -
+  tcs | DecimalField | Related: -
+  tds | DecimalField | Related: -
+  cgst_amt | DecimalField | Related: -
+  sgst_amt | DecimalField | Related: -
+  igst_amt | DecimalField | Related: -
+  utgst_amt | DecimalField | Related: -
+  tcs_amt | DecimalField | Related: -
+  tds_amt | DecimalField | Related: -
+  pkg_fwd | DecimalField | Related: -
+  other_insurance_charge | DecimalField | Related: -
+  pkg_fwd_amt | DecimalField | Related: -
+  other_insurance_charge_amt | DecimalField | Related: -
+  loading_freight_charge | DecimalField | Related: -
+  loading_freight_charge_amt | DecimalField | Related: -
+  less_advance | DecimalField | Related: -
+  less_advance_amt | DecimalField | Related: -
+  demand_advance | DecimalField | Related: -
+  demand_advance_amt | DecimalField | Related: -
+  refination | DecimalField | Related: -
+  refination_amount | DecimalField | Related: -
+  grand_total | DecimalField | Related: -
+
+MODEL: Sales.NewProfomaInvoiceItemDetails
+  id | BigAutoField | Related: -
+  profoma_invice | ForeignKey | Related: Sales.NewProfomaInvoice
+  po_no | CharField | Related: -
+  po_date | DateField | Related: -
+  item_no | CharField | Related: -
+  item_code | CharField | Related: -
+  item_description | CharField | Related: -
+  hsn_code | CharField | Related: -
+  other_description | TextField | Related: -
+  rate | CharField | Related: -
+  perqty | CharField | Related: -
+  rate_type | CharField | Related: -
+  unit | CharField | Related: -
+  discount | CharField | Related: -
+  dis_amt | CharField | Related: -
+  rate_with_dis | CharField | Related: -
+  po_qty | CharField | Related: -
+  bal_qty | CharField | Related: -
+  invoice_qty | CharField | Related: -
+
+MODEL: Store.GeneralDetails
+  id | BigAutoField | Related: -
+  Plant | CharField | Related: -
+  Series | CharField | Related: -
+  Type | CharField | Related: -
+  Supp_Cust | CharField | Related: -
+  GE_No | CharField | Related: -
+  GE_Date | CharField | Related: -
+  GE_Time | CharField | Related: -
+  ChallanNo | CharField | Related: -
+  ChallanDate | DateField | Related: -
+  Select | CharField | Related: -
+  InVoiceNo | CharField | Related: -
+  Invoicedate | DateField | Related: -
+  EWayBillNo | CharField | Related: -
+  EWayBillDate | DateField | Related: -
+  ContactPerson | CharField | Related: -
+  VehicleNo | CharField | Related: -
+  LrNo | CharField | Related: -
+  Transporter | CharField | Related: -
+  Remark | CharField | Related: -
+  po_reference | CharField | Related: -
+  created_by | ForeignKey | Related: auth.User
+
+MODEL: Store.ItemDetails
+  id | BigAutoField | Related: -
+  Work_Order_detail | ForeignKey | Related: Store.GeneralDetails
+  ItemNo | CharField | Related: -
+  Description | CharField | Related: -
+  Qty_NOS | CharField | Related: -
+  QTY_KG | CharField | Related: -
+  Unit_Code | CharField | Related: -
+  Remark | CharField | Related: -
+
+MODEL: Store.NewMrn
+  id | BigAutoField | Related: -
+  Plant | CharField | Related: -
+  Series | CharField | Related: -
+  MRN_no | CharField | Related: -
+  General | BooleanField | Related: -
+  Work_order | BooleanField | Related: -
+  ItemCode | CharField | Related: -
+  Description | CharField | Related: -
+  Qty_1 | CharField | Related: -
+  QtyUnit | CharField | Related: -
+  Unit | CharField | Related: -
+  Type | CharField | Related: -
+  Machine | CharField | Related: -
+  Employee | CharField | Related: -
+  Dept | CharField | Related: -
+  Remark_1 | CharField | Related: -
+  MRN_date | CharField | Related: -
+  MRN_time | CharField | Related: -
+  Remark_2 | CharField | Related: -
+  Approve_status | CharField | Related: -
+
+MODEL: Store.NewMRNTable
+  id | BigAutoField | Related: -
+  New_MRN_Detail | ForeignKey | Related: Store.NewMrn
+  ItemCode | CharField | Related: -
+  Description | CharField | Related: -
+  QtyUnit | CharField | Related: -
+  Qty_1 | CharField | Related: -
+  Type | CharField | Related: -
+  Machine | CharField | Related: -
+  Employee | CharField | Related: -
+  Dept | CharField | Related: -
+  Remark_1 | CharField | Related: -
+
+MODEL: Store.GrnGenralDetail
+  id | BigAutoField | Related: -
+  item | ForeignKey | Related: Sales.OnwardChallanItem
+  Plant | CharField | Related: -
+  Series | CharField | Related: -
+  GateEntryNo | CharField | Related: -
+  SelectSupplier | CharField | Related: -
+  SelectPO | CharField | Related: -
+  AddChallanGrnQty | BooleanField | Related: -
+  SelectItem | CharField | Related: -
+  ItemDropdown | CharField | Related: -
+  HeatNo | CharField | Related: -
+  GrnNo | CharField | Related: -
+  GrnDate | CharField | Related: -
+  GrnTime | TimeField | Related: -
+  ChallanNo | CharField | Related: -
+  ChallanDate | CharField | Related: -
+  InvoiceNo | CharField | Related: -
+  InvoiceDate | CharField | Related: -
+  EWayBillNo | CharField | Related: -
+  EWayBillDate | CharField | Related: -
+  VehicleNo | CharField | Related: -
+  LrNo | CharField | Related: -
+  Transporter | CharField | Related: -
+  PreparedBy | CharField | Related: -
+  CheckedBy | CharField | Related: -
+  TcNo | CharField | Related: -
+  TcDate | CharField | Related: -
+  QcCheck | BooleanField | Related: -
+  Delivery | BooleanField | Related: -
+  Remark | CharField | Related: -
+  PaymentTermDay | CharField | Related: -
+
+MODEL: Store.NewGrnList
+  id | BigAutoField | Related: -
+  New_MRN_Detail | ForeignKey | Related: Store.GrnGenralDetail
+  PoNo | CharField | Related: -
+  Date | CharField | Related: -
+  ItemNoCode | CharField | Related: -
+  Description | CharField | Related: -
+  Rate | CharField | Related: -
+  PoQty | CharField | Related: -
+  BalQty | CharField | Related: -
+  ChalQty | CharField | Related: -
+  GrnQty | DecimalField | Related: -
+  ShortExcessQty | CharField | Related: -
+  UnitCode | CharField | Related: -
+  Total | CharField | Related: -
+  HeatNo | CharField | Related: -
+  MfgDate | CharField | Related: -
+
+MODEL: Store.GrnGst
+  id | BigAutoField | Related: -
+  New_MRN_Detail | ForeignKey | Related: Store.GrnGenralDetail
+  ItemCode | CharField | Related: -
+  HSN | CharField | Related: -
+  PoRate | CharField | Related: -
+  DiscRate | CharField | Related: -
+  Qty | CharField | Related: -
+  Discount | CharField | Related: -
+  PackAmt | CharField | Related: -
+  TransAmt | CharField | Related: -
+  AssValue | CharField | Related: -
+  CGST | CharField | Related: -
+  SGST | CharField | Related: -
+  IGST | CharField | Related: -
+  VAT | CharField | Related: -
+  CESS | CharField | Related: -
+  total | DecimalField | Related: -
+
+MODEL: Store.GrnGstTDC
+  id | BigAutoField | Related: -
+  New_MRN_Detail | ForeignKey | Related: Store.GrnGenralDetail
+  assessable_value | DecimalField | Related: -
+  packing_forwarding_charges | DecimalField | Related: -
+  transport_charges | DecimalField | Related: -
+  insurance | DecimalField | Related: -
+  installation_charges | DecimalField | Related: -
+  other_charges | DecimalField | Related: -
+  Tds | DecimalField | Related: -
+  cgst | DecimalField | Related: -
+  sgst | DecimalField | Related: -
+  igst | DecimalField | Related: -
+  vat | DecimalField | Related: -
+  cess_amount | DecimalField | Related: -
+  tcs_amount | DecimalField | Related: -
+  grand_total | DecimalField | Related: -
+
+MODEL: Store.RefTC
+  id | BigAutoField | Related: -
+  New_MRN_Detail | ForeignKey | Related: Store.GrnGenralDetail
+  ItemCode | CharField | Related: -
+  ItemDesc | CharField | Related: -
+  MillTcName | CharField | Related: -
+  MillTcNo | CharField | Related: -
+  MillTcDate | CharField | Related: -
+  Location | CharField | Related: -
+
+MODEL: Store.InwardChallan
+  id | BigAutoField | Related: -
+  InwardF4No | CharField | Related: -
+  InwardDate | CharField | Related: -
+  InwardTime | CharField | Related: -
+  ChallanNo | CharField | Related: -
+  ChallanDate | DateField | Related: -
+  GateEnrtyNo | CharField | Related: -
+  InvoiceNo | CharField | Related: -
+  InvoiceDate | DateField | Related: -
+  EWayBillQty | CharField | Related: -
+  EWayBillNo | CharField | Related: -
+  VehicleNo | CharField | Related: -
+  LrNo | CharField | Related: -
+  Transporter | CharField | Related: -
+  PreparedBy | CharField | Related: -
+  CheckedBy | CharField | Related: -
+  TcNo | CharField | Related: -
+  TcDate | DateField | Related: -
+  Remark | CharField | Related: -
+  DeliveryInTime | BooleanField | Related: -
+  TotalItem | CharField | Related: -
+  TotalQtyNo | CharField | Related: -
+  TotalQtyKg | CharField | Related: -
+  Store | CharField | Related: -
+
+MODEL: Store.Job_Work
+  id | BigAutoField | Related: -
+  InwardF4No | CharField | Related: -
+  InwardDate | CharField | Related: -
+  InwardTime | CharField | Related: -
+  ChallanNo | CharField | Related: -
+  ChallanDate | DateField | Related: -
+  SubVendor | CharField | Related: -
+  DcNo | CharField | Related: -
+  DcDate | CharField | Related: -
+  EWayBillQty | CharField | Related: -
+  EWayBillNo | CharField | Related: -
+  VehicleNo | CharField | Related: -
+  LrNo | CharField | Related: -
+  Transporter | CharField | Related: -
+  PreparedBy | CharField | Related: -
+  CheckedBy | CharField | Related: -
+  VehicleTime | CharField | Related: -
+  TcNo | CharField | Related: -
+  TcDate | DateField | Related: -
+  Remark | CharField | Related: -
+  DeliveryInTime | BooleanField | Related: -
+  ClearingStatus | CharField | Related: -
+  VehicleOutTime | CharField | Related: -
+
+MODEL: Store.VendorScrap
+  id | BigAutoField | Related: -
+  InWardNo | CharField | Related: -
+  InWardDate | DateField | Related: -
+  InWardTime | CharField | Related: -
+  ChallanNo | CharField | Related: -
+  ChallonDate | DateField | Related: -
+  GIN_No | CharField | Related: -
+  InvoiceNo | CharField | Related: -
+  InvoiceDate | DateField | Related: -
+  PreparedBy | CharField | Related: -
+  CheckedBy | CharField | Related: -
+  VehicleNo | CharField | Related: -
+  LrNo | CharField | Related: -
+  Transporter | CharField | Related: -
+  Remark | CharField | Related: -
+  DeliveryInTime | BooleanField | Related: -
+
+MODEL: Store.MaterialIssue
+  id | BigAutoField | Related: -
+  Item | CharField | Related: -
+  ItemDescription | CharField | Related: -
+  AvailableStock | CharField | Related: -
+  Machine | CharField | Related: -
+  StoreName | CharField | Related: -
+  Qty | CharField | Related: -
+  Unit | CharField | Related: -
+  Remark | CharField | Related: -
+  MrnNo | CharField | Related: -
+  Employee | CharField | Related: -
+
+MODEL: Store.Material_Issue_General
+  id | BigAutoField | Related: -
+  Item | CharField | Related: -
+  ItemDescription | CharField | Related: -
+  AvailableStock | CharField | Related: -
+  StockStatus | CharField | Related: -
+  Machine | CharField | Related: -
+  StoreName | CharField | Related: -
+  Qty | CharField | Related: -
+  Unit | CharField | Related: -
+  Remark | CharField | Related: -
+  MrnNo | CharField | Related: -
+  Employee | CharField | Related: -
+
+MODEL: Store.SecondDeliveryChallan
+  id | BigAutoField | Related: -
+  ChallanNo | CharField | Related: -
+  VehicleNo | CharField | Related: -
+  Contractor | CharField | Related: -
+  ChallanDate | DateField | Related: -
+  Transport | CharField | Related: -
+  EWayBillNo | CharField | Related: -
+  PoNo | CharField | Related: -
+  Ref_Person | CharField | Related: -
+  LrNo | CharField | Related: -
+  PoDate | CharField | Related: -
+  Department | CharField | Related: -
+  Remark | CharField | Related: -
+  AssessableValue | CharField | Related: -
+  CGST | CharField | Related: -
+  SGST | CharField | Related: -
+  IGST | CharField | Related: -
+  GrandTotal | CharField | Related: -
+
+MODEL: Store.DC_GRN
+  id | BigAutoField | Related: -
+  GrnNo | CharField | Related: -
+  GrnDate | CharField | Related: -
+  GrnTime | CharField | Related: -
+  ChallanNo | CharField | Related: -
+  ChallanDate | DateField | Related: -
+  InvoiceNo | CharField | Related: -
+  InvoiceDate | DateField | Related: -
+  VehicleNo | CharField | Related: -
+  LrNo | CharField | Related: -
+  Transporter | CharField | Related: -
+  PreparedBy | CharField | Related: -
+  CheckedBy | CharField | Related: -
+  Remark | CharField | Related: -
+  DeliveryInTime | BooleanField | Related: -
+  QcCheck | BooleanField | Related: -
+
+MODEL: Store.MainGroup
+  id | BigAutoField | Related: -
+  name | CharField | Related: -
+
+MODEL: Store.ItemGroup
+  id | BigAutoField | Related: -
+  name | CharField | Related: -
+
+MODEL: Store.ItemTable
+  id | BigAutoField | Related: -
+  main_group | ForeignKey | Related: Store.MainGroup
+  item_group | ForeignKey | Related: Store.ItemGroup
+  name | CharField | Related: -
+  age | IntegerField | Related: -
+  part_no | CharField | Related: -
+
+MODEL: Store.MaterialChallan
+  id | BigAutoField | Related: -
+  Plant | CharField | Related: -
+  ChallanNo | CharField | Related: -
+  Series | CharField | Related: -
+  Type | CharField | Related: -
+  Item | CharField | Related: -
+  ItemDescription | CharField | Related: -
+  Available | CharField | Related: -
+  Stock | CharField | Related: -
+  Machine | CharField | Related: -
+  StoreName | CharField | Related: -
+  Qty | CharField | Related: -
+  Unit | CharField | Related: -
+  Remark | CharField | Related: -
+  MrnNo | CharField | Related: -
+  Employee | CharField | Related: -
+  Dept | CharField | Related: -
+  MaterialIssueDate | CharField | Related: -
+  MaterialIssueTime | CharField | Related: -
+  Contractor | CharField | Related: -
+
+MODEL: Store.MaterialChallanTable
+  id | BigAutoField | Related: -
+  MaterialChallanDetail | ForeignKey | Related: Store.MaterialChallan
+  ItemDescription | CharField | Related: -
+  HeatNo | CharField | Related: -
+  Stock | CharField | Related: -
+  Qty | CharField | Related: -
+  Unit | CharField | Related: -
+  Machine | CharField | Related: -
+  NatureOfWork | CharField | Related: -
+  MrnNo | CharField | Related: -
+  CoilNo | CharField | Related: -
+  Employee | CharField | Related: -
+  Dept | CharField | Related: -
+
+MODEL: Store.NewDCgrn
+  id | BigAutoField | Related: -
+  Plant | CharField | Related: -
+  DCGRNno | CharField | Related: -
+  Type | CharField | Related: -
+  GateEntryNo | CharField | Related: -
+  Series | CharField | Related: -
+  SuppCust | CharField | Related: -
+  SelectDC | CharField | Related: -
+  Item | CharField | Related: -
+  GRNno | CharField | Related: -
+  GRNDate | CharField | Related: -
+  GRNTime | CharField | Related: -
+  ChallanNo | CharField | Related: -
+  ChallanDate | CharField | Related: -
+  VehicleNo | CharField | Related: -
+  LRno | CharField | Related: -
+  Trasporter | CharField | Related: -
+  PreparedBy | CharField | Related: -
+  CheckedByApprovedBy | CharField | Related: -
+  Remark | CharField | Related: -
+  DeliveryInTime | CharField | Related: -
+  QCcheck | CharField | Related: -
+
+MODEL: Store.NewDCgrnTable
+  id | BigAutoField | Related: -
+  NewDCgrnDetail | ForeignKey | Related: Store.NewDCgrn
+  DCno | CharField | Related: -
+  Date | CharField | Related: -
+  ItemCode | CharField | Related: -
+  Description | CharField | Related: -
+  Rate | CharField | Related: -
+  DCqty | CharField | Related: -
+  Balqty | CharField | Related: -
+  Chalqty | CharField | Related: -
+  GRNqty | CharField | Related: -
+  ShortExcessqty | CharField | Related: -
+  UnitCode | CharField | Related: -
+  Total | CharField | Related: -
+  HeatCode | CharField | Related: -
+  Remark | CharField | Related: -
+
+MODEL: Store.InwardChallan2
+  id | BigAutoField | Related: -
+  Routing | CharField | Related: -
+  Plant | CharField | Related: -
+  Series | CharField | Related: -
+  InwardChallanNo | CharField | Related: -
+  SupplierName | CharField | Related: -
+  OutwardChallan | CharField | Related: -
+  ItemName | CharField | Related: -
+  InwardF4No | CharField | Related: -
+  InwardDate | CharField | Related: -
+  InwardTime | CharField | Related: -
+  ChallanNo | CharField | Related: -
+  ChallanDate | CharField | Related: -
+  GateEntryNo | CharField | Related: -
+  InvoiceNo | CharField | Related: -
+  InvoiceDate | CharField | Related: -
+  EwayBillQty | CharField | Related: -
+  EwayBillNo | CharField | Related: -
+  VehicleNo | CharField | Related: -
+  LrNo | CharField | Related: -
+  Transporter | CharField | Related: -
+  PreparedBy | CharField | Related: -
+  CheckedBy | CharField | Related: -
+  TcNo | CharField | Related: -
+  TcDate | CharField | Related: -
+  Remark | CharField | Related: -
+  DeliveryInTime | CharField | Related: -
+  TotalItem | CharField | Related: -
+  TotalQtyNo | CharField | Related: -
+  TotalQtyKg | CharField | Related: -
+  Store | CharField | Related: -
+  TOC | CharField | Related: -
+  PackFwrdCharges | CharField | Related: -
+  TransportCharges | CharField | Related: -
+  Insurance | CharField | Related: -
+  InstallationCharge | CharField | Related: -
+  OtherCharges | CharField | Related: -
+  CGST | CharField | Related: -
+  SGST | CharField | Related: -
+  IGST | CharField | Related: -
+  TCS | CharField | Related: -
+  GRTotal | CharField | Related: -
+
+MODEL: Store.InwardChallanTable
+  id | BigAutoField | Related: -
+  InwardChallanDetail | ForeignKey | Related: Store.InwardChallan2
+  OutNo | CharField | Related: -
+  OutDate | CharField | Related: -
+  ItemDescription | CharField | Related: -
+  opno | CharField | Related: -
+  OutIn | CharField | Related: -
+  Unit | CharField | Related: -
+  OutQty | CharField | Related: -
+  BalQty | CharField | Related: -
+  ChallanQty | CharField | Related: -
+  InQtyNOS | CharField | Related: -
+  InQtyKg | CharField | Related: -
+  JwRate | CharField | Related: -
+  heat_no | CharField | Related: -
+
+MODEL: Store.InwardChallanGSTDetails
+  id | BigAutoField | Related: -
+  InwardChallanDetail | ForeignKey | Related: Store.InwardChallan2
+  ItemCode | CharField | Related: -
+  SACCode | CharField | Related: -
+  PORate | CharField | Related: -
+  RateType | CharField | Related: -
+  Qty | CharField | Related: -
+  Discount | CharField | Related: -
+  PackAmt | CharField | Related: -
+  TransAmt | CharField | Related: -
+  AssValue | CharField | Related: -
+  CGST | CharField | Related: -
+  SGST | CharField | Related: -
+  IGST | CharField | Related: -
+
+MODEL: Store.JobworkInwardChallan
+  id | BigAutoField | Related: -
+  Plant | CharField | Related: -
+  Series | CharField | Related: -
+  NO | CharField | Related: -
+  GateEntryNo | CharField | Related: -
+  Customer | CharField | Related: -
+  SelectItem | CharField | Related: -
+  ItemCode | CharField | Related: -
+  ChallanQty | CharField | Related: -
+  GRNQty | CharField | Related: -
+  MaterialRate | CharField | Related: -
+  HeatNo | CharField | Related: -
+  CustHeatNo | CharField | Related: -
+  RMSpecification | CharField | Related: -
+  PaticularNatureOfProcess | CharField | Related: -
+  InwardF4No | CharField | Related: -
+  InwardDate | CharField | Related: -
+  InwardTime | CharField | Related: -
+  ChallanNo | CharField | Related: -
+  ChallanDate | CharField | Related: -
+  SubVendor | CharField | Related: -
+  DCNo | CharField | Related: -
+  DCDate | CharField | Related: -
+  WayBillQty | CharField | Related: -
+  WayBillNo | CharField | Related: -
+  VehicleNo | CharField | Related: -
+  LrNo | CharField | Related: -
+  Transporter | CharField | Related: -
+  PrepartedBy | CharField | Related: -
+  CheckedBy | CharField | Related: -
+  VehicleInTime | CharField | Related: -
+  TCNo | CharField | Related: -
+  TCDate | CharField | Related: -
+  Remark | CharField | Related: -
+  DevileryInTime | CharField | Related: -
+  ClearingStatus | CharField | Related: -
+  VehicleOutTime | CharField | Related: -
+
+MODEL: Store.JobworkInwardChallanTable
+  id | BigAutoField | Related: -
+  JobworkInwardChallanDetail | ForeignKey | Related: Store.JobworkInwardChallan
+  ItemCode | CharField | Related: -
+  Operation | CharField | Related: -
+  ChallanQty | CharField | Related: -
+  GRNQty | CharField | Related: -
+  MaterialRate | CharField | Related: -
+  HeatNo | CharField | Related: -
+  CustHeatNo | CharField | Related: -
+  ParticularNatureOfProcess | CharField | Related: -
+  FGPartCode | CharField | Related: -
+
+MODEL: Store.FGMovement
+  id | BigAutoField | Related: -
+  trn_no | CharField | Related: -
+  date | DateField | Related: -
+  fg_item_code | CharField | Related: -
+  fg_item_name | CharField | Related: -
+  fg_item_description | TextField | Related: -
+  operation | CharField | Related: -
+  ok_qty | DecimalField | Related: -
+  rework_qty | DecimalField | Related: -
+  reject_qty | DecimalField | Related: -
+  heat_code | CharField | Related: -
+  stock_view | CharField | Related: -
+  remark | TextField | Related: -
+  created_by | ForeignKey | Related: auth.User
+  created_at | DateTimeField | Related: -
+  updated_at | DateTimeField | Related: -
+
+MODEL: Store.OpeningStockFG
+  id | BigAutoField | Related: -
+  plant | CharField | Related: -
+  tm_no | CharField | Related: -
+  tm_date | DateField | Related: -
+  item_code | CharField | Related: -
+  part_code | CharField | Related: -
+  heat_no | CharField | Related: -
+  new_heat_no | CharField | Related: -
+  ok_qty | DecimalField | Related: -
+  rework_qty | DecimalField | Related: -
+  reject_qty | DecimalField | Related: -
+  rate | DecimalField | Related: -
+  remark_note | TextField | Related: -
+
+MODEL: Store.DeliveryChallan
+  id | BigAutoField | Related: -
+  plant | CharField | Related: -
+  dc_series | CharField | Related: -
+  dc_type | CharField | Related: -
+  inventory | CharField | Related: -
+  supplier | CharField | Related: -
+  add_code | CharField | Related: -
+  challan_no | CharField | Related: -
+  po_no | CharField | Related: -
+  vehical_no | CharField | Related: -
+  contractor | CharField | Related: -
+  challan_date | DateField | Related: -
+  transport | CharField | Related: -
+  e_way_bill_no | CharField | Related: -
+  ref_person_no | CharField | Related: -
+  lr_no | CharField | Related: -
+  po_date | DateField | Related: -
+  deparment | CharField | Related: -
+  assessable_value | DecimalField | Related: -
+  cgst_amt | DecimalField | Related: -
+  sgst_amt | DecimalField | Related: -
+  igst_amt | DecimalField | Related: -
+  grand_total | DecimalField | Related: -
+  remark | TextField | Related: -
+  user | CharField | Related: -
+
+MODEL: Store.DeliveryChallanItem
+  id | BigAutoField | Related: -
+  delivery_challan | ForeignKey | Related: Store.DeliveryChallan
+  item_no | CharField | Related: -
+  item_code | CharField | Related: -
+  item_desc | CharField | Related: -
+  hsn_code | CharField | Related: -
+  purpose | CharField | Related: -
+  unit | CharField | Related: -
+  rate | DecimalField | Related: -
+  qty | DecimalField | Related: -
+  cgst | DecimalField | Related: -
+  sgst | DecimalField | Related: -
+  igst | DecimalField | Related: -
+
+MODEL: All_Masters.TaxDetails
+  id | BigAutoField | Related: -
+  HSN_SAC_Code | CharField | Related: -
+  HSN_SAC_Desc | CharField | Related: -
+  CGST | CharField | Related: -
+  SGST | CharField | Related: -
+  IGST | CharField | Related: -
+  UTGST | CharField | Related: -
+  export_SGST | CharField | Related: -
+  export_CGST | CharField | Related: -
+  export_IGST | CharField | Related: -
+  Cess | CharField | Related: -
+  Is_Exempt | CharField | Related: -
+  Type | CharField | Related: -
+
+MODEL: All_Masters.TaxCode
+  id | BigAutoField | Related: -
+  Tax_Code | CharField | Related: -
+  Tax_Desc | CharField | Related: -
+  Module | CharField | Related: -
+  GST_Tax_Code | CharField | Related: -
+  CGST | CharField | Related: -
+  SGST | CharField | Related: -
+  IGST | CharField | Related: -
+  Cess | CharField | Related: -
+
+MODEL: All_Masters.Cut_Wise
+  id | BigAutoField | Related: -
+  HSN_Code | CharField | Related: -
+  Cust_Name | CharField | Related: -
+  Item | CharField | Related: -
+  Cust_PO_NO | CharField | Related: -
+  CGST | CharField | Related: -
+  SGST | CharField | Related: -
+  IGST | CharField | Related: -
+  UTGST | CharField | Related: -
+  EXPORT_CGST | CharField | Related: -
+  EXPORT_SGST | CharField | Related: -
+  EXPORT_IGST | CharField | Related: -
+  CESS | CharField | Related: -
+
+MODEL: All_Masters.ExcelFile
+  id | BigAutoField | Related: -
+  file | FileField | Related: -
+  uploaded_at | DateTimeField | Related: -
+
+MODEL: All_Masters.ItemMaster
+  id | BigAutoField | Related: -
+  Main_Group | CharField | Related: -
+  SE_Item | CharField | Related: -
+  Unit_Code | CharField | Related: -
+  Part_Code | CharField | Related: -
+  Cut_Weight_kg | CharField | Related: -
+  Rate | CharField | Related: -
+  Revision_No | CharField | Related: -
+  Item_Size | CharField | Related: -
+  Heat_Treatment | CharField | Related: -
+  Color_Code | CharField | Related: -
+  Min_Rate | CharField | Related: -
+  Length | CharField | Related: -
+  Shape | CharField | Related: -
+  Rate_Remark | CharField | Related: -
+  Metal_Type | CharField | Related: -
+  Specific_Gravity | CharField | Related: -
+  Item_Group | CharField | Related: -
+  Name_Description | CharField | Related: -
+  Store_Location | CharField | Related: -
+  Route | CharField | Related: -
+  Parent_FG_Code | CharField | Related: -
+  Finish_Weight | CharField | Related: -
+  Sector | CharField | Related: -
+  SAC_Code | CharField | Related: -
+  Item_Sector | CharField | Related: -
+  Hardness | CharField | Related: -
+  Male | CharField | Related: -
+  Max_Rate | CharField | Related: -
+  Thickness | CharField | Related: -
+  Diameter | CharField | Related: -
+  Other_Desce | CharField | Related: -
+  Metal | CharField | Related: -
+  Finish | CharField | Related: -
+  Subgroup | CharField | Related: -
+  HSN_SAC_Code | CharField | Related: -
+  Gross_Weight | CharField | Related: -
+  Tool_Die_Life | CharField | Related: -
+  Resharpening_Reconditionning | CharField | Related: -
+  Item_ClassName | CharField | Related: -
+  QC_Application | CharField | Related: -
+  Jominy | CharField | Related: -
+  Microstructure | CharField | Related: -
+  Drawing_No | CharField | Related: -
+  Width | CharField | Related: -
+  Old_ERP_Code | CharField | Related: -
+  Note | CharField | Related: -
+  KgMM3 | CharField | Related: -
+
+MODEL: All_Masters.ItemTable
+  id | BigAutoField | Related: -
+  main_group | CharField | Related: -
+  item_group | CharField | Related: -
+  part_no | CharField | Related: -
+  Unit_Code | CharField | Related: -
+  Part_Code | CharField | Related: -
+  Cut_Weight_kg | CharField | Related: -
+  Rate | CharField | Related: -
+  Revision_No | CharField | Related: -
+  Item_Size | CharField | Related: -
+  Heat_Treatment | CharField | Related: -
+  Color_Code | CharField | Related: -
+  Min_Rate | CharField | Related: -
+  Length | CharField | Related: -
+  Shape | CharField | Related: -
+  Rate_Remark | CharField | Related: -
+  Metal_Type | CharField | Related: -
+  Specific_Gravity | CharField | Related: -
+  Name_Description | CharField | Related: -
+  Store_Location | CharField | Related: -
+  Route | CharField | Related: -
+  Parent_FG_Code | CharField | Related: -
+  Finish_Weight | CharField | Related: -
+  Sector | CharField | Related: -
+  SAC_Code | CharField | Related: -
+  Item_Sector | CharField | Related: -
+  Hardness | CharField | Related: -
+  Male | CharField | Related: -
+  Max_Rate | CharField | Related: -
+  Thickness | CharField | Related: -
+  Diameter | CharField | Related: -
+  Other_Desce | CharField | Related: -
+  Metal | CharField | Related: -
+  Finish | CharField | Related: -
+  Subgroup | CharField | Related: -
+  HSN_SAC_Code | CharField | Related: -
+  Gross_Weight | CharField | Related: -
+  Tool_Die_Life | CharField | Related: -
+  Resharpening_Reconditionning | CharField | Related: -
+  Item_ClassName | CharField | Related: -
+  QC_Application | CharField | Related: -
+  Jominy | CharField | Related: -
+  Microstructure | CharField | Related: -
+  Drawing_No | CharField | Related: -
+  Width | CharField | Related: -
+  Old_ERP_Code | CharField | Related: -
+  Note | CharField | Related: -
+  KgMM3 | CharField | Related: -
+  created_by | ForeignKey | Related: auth.User
+  is_verified | BooleanField | Related: -
+
+MODEL: All_Masters.Item_Master_Data2_Model
+  id | BigAutoField | Related: -
+  item | OneToOneField | Related: All_Masters.ItemTable
+  Max_GRN_Qty | CharField | Related: -
+  Scrap_Rate | CharField | Related: -
+  Machine | CharField | Related: -
+  Item_Shelf_Life | CharField | Related: -
+  Item_Wip_Wt | CharField | Related: -
+  Min_Level | CharField | Related: -
+  Inventry_Service | CharField | Related: -
+  CPC_Code | CharField | Related: -
+  Auxiliary_Factor | CharField | Related: -
+  Mechanical_Std | CharField | Related: -
+  Tool_Layout_No | CharField | Related: -
+  Is_Service | CharField | Related: -
+  Sales_Conversion_Factor | CharField | Related: -
+  GRN_Conversion_Factor | CharField | Related: -
+  Packing_Cost | CharField | Related: -
+  Production_Lead_Time | CharField | Related: -
+  Buyer | CharField | Related: -
+  Qty_Packing | CharField | Related: -
+  Item_Category | CharField | Related: -
+  Machine_Weight | CharField | Related: -
+  Buffer_Qty | CharField | Related: -
+  MOQ | CharField | Related: -
+  Max_Level | CharField | Related: -
+  BOM_Type | CharField | Related: -
+  Product_Category | CharField | Related: -
+  Over_Head_Rate | CharField | Related: -
+  Valuation_Method | CharField | Related: -
+  Dimensional_Std_Reference | CharField | Related: -
+  Raw_Material_Grade | CharField | Related: -
+  RM_Tolerance | CharField | Related: -
+  FG_Std_Cavity | CharField | Related: -
+  Design_Cost | CharField | Related: -
+  Transport_Cost | CharField | Related: -
+  Purchase_Lead_Time | CharField | Related: -
+  Business_Head | CharField | Related: -
+  Project_Name | CharField | Related: -
+  Department | CharField | Related: -
+  Eoonomical_Batch_Size | CharField | Related: -
+  Re_Order_Level | CharField | Related: -
+  Pre_Shift_Qty | CharField | Related: -
+  Scrap_Item | CharField | Related: -
+  Scrap_Qty | CharField | Related: -
+  Purchase_GL | CharField | Related: -
+  Business_Associate | CharField | Related: -
+
+MODEL: All_Masters.Technical_Specification_Model
+  id | BigAutoField | Related: -
+  item | ForeignKey | Related: All_Masters.ItemTable
+  Specification | CharField | Related: -
+  Parameter | CharField | Related: -
+
+MODEL: All_Masters.NPD_Model
+  id | BigAutoField | Related: -
+  item | ForeignKey | Related: All_Masters.ItemTable
+  NPD | CharField | Related: -
+  CustomerName | CharField | Related: -
+  NPD_Qty | CharField | Related: -
+  NPD_Due_Date | CharField | Related: -
+
+MODEL: All_Masters.MainGroup2
+  id | BigAutoField | Related: -
+  prefix | CharField | Related: -
+  subgroup_code | CharField | Related: -
+  subgroup_name | CharField | Related: -
+  inventory | CharField | Related: -
+
+MODEL: All_Masters.ItemGroup2
+  id | BigAutoField | Related: -
+  main_group_name | CharField | Related: -
+  prefix | CharField | Related: -
+  group_name | CharField | Related: -
+
+MODEL: All_Masters.MainGroup_Model
+  id | BigAutoField | Related: -
+  Prefix | CharField | Related: -
+  Sub_Group_Code | CharField | Related: -
+  Sub_Group_Name | CharField | Related: -
+  Inventory | CharField | Related: -
+
+MODEL: All_Masters.UnitCode_Model
+  id | BigAutoField | Related: -
+  UnitName | CharField | Related: -
+
+MODEL: All_Masters.TDC_Model
+  id | BigAutoField | Related: -
+  Prefix | CharField | Related: -
+  Name | CharField | Related: -
+
+MODEL: All_Masters.MetalType_Model
+  id | BigAutoField | Related: -
+  Prefix | CharField | Related: -
+  MetalType | CharField | Related: -
+  ItemSizeUnit | CharField | Related: -
+
+MODEL: All_Masters.Item_Group_Item_Master_Model
+  id | BigAutoField | Related: -
+  MainGroupName | CharField | Related: -
+  Prefix | CharField | Related: -
+  GroupName | CharField | Related: -
+
+MODEL: All_Masters.Store_Location_Item_Master_Model
+  id | BigAutoField | Related: -
+  EnterStoreName | CharField | Related: -
+
+MODEL: All_Masters.Route_Item_Master_Model
+  id | BigAutoField | Related: -
+  Prefix | CharField | Related: -
+  Name | CharField | Related: -
+
+MODEL: All_Masters.Parent_FG_Code_Item_Master_Model
+  id | BigAutoField | Related: -
+  Parent_FG_Code | CharField | Related: -
+
+MODEL: All_Masters.Sector_Item_Master_Model
+  id | BigAutoField | Related: -
+  Sector_Prefix | CharField | Related: -
+  Sector_Name | CharField | Related: -
+
+MODEL: All_Masters.Item_Section_Item_Master_Model
+  id | BigAutoField | Related: -
+  Prefix | CharField | Related: -
+  Section_Name | CharField | Related: -
+
+MODEL: All_Masters.Type_Grade_New_Model
+  id | BigAutoField | Related: -
+  SubGroup | CharField | Related: -
+  Prefix | CharField | Related: -
+  Item_Grade_Name | CharField | Related: -
+  Colour_Code | CharField | Related: -
+
+MODEL: All_Masters.Sub_Group_Item_Master_Model
+  id | BigAutoField | Related: -
+  Main_Group | CharField | Related: -
+  Sub_Group | CharField | Related: -
+  Prefix | CharField | Related: -
+  Name | CharField | Related: -
+
+MODEL: All_Masters.Qty_Packing_Model
+  id | BigAutoField | Related: -
+  EnterUnit_Name | CharField | Related: -
+
+MODEL: All_Masters.Supplier_Customer
+  id | BigAutoField | Related: -
+  Type | CharField | Related: -
+  Name | CharField | Related: -
+  Address_Line_1 | CharField | Related: -
+  Region | CharField | Related: -
+  PAN_NO | CharField | Related: -
+  PAN_Type | CharField | Related: -
+  State_Code | CharField | Related: -
+  GST_Tax_Code | CharField | Related: -
+  Email_Id | CharField | Related: -
+  Contact_No | CharField | Related: -
+  TCS | CharField | Related: -
+  Insurance_Policy_No | CharField | Related: -
+  Subcon_Challan | CharField | Related: -
+  GL | CharField | Related: -
+  Code_No | CharField | Related: -
+  Payment_Term | CharField | Related: -
+  Country | CharField | Related: -
+  Currency | CharField | Related: -
+  Pin_Code | CharField | Related: -
+  City | CharField | Related: -
+  TDS_Rate | CharField | Related: -
+  GST_No | CharField | Related: -
+  GST_No2 | CharField | Related: -
+  Invoice_Type | CharField | Related: -
+  CIN_No | CharField | Related: -
+  Website | CharField | Related: -
+  Incoterms | CharField | Related: -
+  Insurance_Policy_Expiry_Date | CharField | Related: -
+  VAT_TIN | CharField | Related: -
+  Montly_Sale | CharField | Related: -
+  Sector | CharField | Related: -
+  Group | CharField | Related: -
+  Distance | CharField | Related: -
+  Vendor_Code | CharField | Related: -
+  Legal_Name_GST | CharField | Related: -
+  Cust_Short_Name | CharField | Related: -
+  MSME_Type | CharField | Related: -
+  MSME_No | CharField | Related: -
+  LUT_No | CharField | Related: -
+  ISO | CharField | Related: -
+  QMSC_Code | CharField | Related: -
+  QMSC_Date | CharField | Related: -
+  Active | CharField | Related: -
+  Std_Packing | CharField | Related: -
+  Old_ERP_Code | CharField | Related: -
+  Delivery_Lead_Time | CharField | Related: -
+  EORI_No | CharField | Related: -
+  Montly_Purchase | CharField | Related: -
+  Discount_Per | CharField | Related: -
+
+MODEL: All_Masters.Customer
+  id | BigAutoField | Related: -
+  name | CharField | Related: -
+  code | CharField | Related: -
+
+MODEL: All_Masters.Supplier
+  id | BigAutoField | Related: -
+  name | CharField | Related: -
+  code | CharField | Related: -
+
+MODEL: All_Masters.JobWork
+  id | BigAutoField | Related: -
+  name | CharField | Related: -
+  code | CharField | Related: -
+
+MODEL: All_Masters.CSJW
+  id | BigAutoField | Related: -
+  name | CharField | Related: -
+  code | CharField | Related: -
+
+MODEL: All_Masters.Type_Model
+  id | BigAutoField | Related: -
+  Prefix | CharField | Related: -
+  Category_Name | CharField | Related: -
+
+MODEL: All_Masters.Region_Model
+  id | BigAutoField | Related: -
+  RegionCode | CharField | Related: -
+  RegionName | CharField | Related: -
+
+MODEL: All_Masters.StateCode_Model
+  id | BigAutoField | Related: -
+  StateName | CharField | Related: -
+  State_No_Numeric | CharField | Related: -
+  State_Code_Alpha | CharField | Related: -
+
+MODEL: All_Masters.PaymentTerm_Model
+  id | BigAutoField | Related: -
+  Days | IntegerField | Related: -
+
+MODEL: All_Masters.Country_Model
+  id | BigAutoField | Related: -
+  Code | CharField | Related: -
+  Country | CharField | Related: -
+
+MODEL: All_Masters.Currency_Model
+  id | BigAutoField | Related: -
+  Code | CharField | Related: -
+  Symbol | CharField | Related: -
+  Description | CharField | Related: -
+
+MODEL: All_Masters.City_Model
+  id | BigAutoField | Related: -
+  CityName | CharField | Related: -
+
+MODEL: All_Masters.Sector_Model
+  id | BigAutoField | Related: -
+  Sector_Prefix | CharField | Related: -
+  SectorName | CharField | Related: -
+
+MODEL: All_Masters.Group_Model
+  id | BigAutoField | Related: -
+  Prefix | CharField | Related: -
+  Group | CharField | Related: -
+
+MODEL: All_Masters.QMSC_Code_Model
+  id | BigAutoField | Related: -
+  QMSC_Code | CharField | Related: -
+  QMSC_Code_Desc | CharField | Related: -
+
+MODEL: All_Masters.SupplierType
+  id | BigAutoField | Related: -
+  name | CharField | Related: -
+  code | CharField | Related: -
+
+MODEL: All_Masters.CustomerType
+  id | BigAutoField | Related: -
+  name | CharField | Related: -
+  code | CharField | Related: -
+
+MODEL: All_Masters.JobworkType
+  id | BigAutoField | Related: -
+  name | CharField | Related: -
+  code | CharField | Related: -
+
+MODEL: All_Masters.CSJWType
+  id | BigAutoField | Related: -
+  name | CharField | Related: -
+  code | CharField | Related: -
+
+MODEL: All_Masters.Item_Cross_Model
+  id | BigAutoField | Related: -
+  ItemName | CharField | Related: -
+  Cust_Supp_Name | CharField | Related: -
+  Cross_Ref_Item_No | CharField | Related: -
+  Cross_Ref_Item_Desc | CharField | Related: -
+  Remark | CharField | Related: -
+  Model | CharField | Related: -
+  ModelNo | CharField | Related: -
+  DrawingNo | CharField | Related: -
+  RevNo | CharField | Related: -
+  Min_Order_Qty | CharField | Related: -
+  Packing_Qty | CharField | Related: -
+
+MODEL: All_Masters.Supplier_Item_Model
+  id | BigAutoField | Related: -
+  Cust_Supp_Name | CharField | Related: -
+  Main_Group | CharField | Related: -
+  ItemName | CharField | Related: -
+  Rate | CharField | Related: -
+
+MODEL: All_Masters.Item_VA_Rate_Model
+  id | BigAutoField | Related: -
+  Cust_Supp_Name | CharField | Related: -
+  ItemName | CharField | Related: -
+  VARate1 | CharField | Related: -
+  VARate2 | CharField | Related: -
+
+MODEL: All_Masters.Work_Center_Model
+  id | BigAutoField | Related: -
+  Plant | CharField | Related: -
+  Category | CharField | Related: -
+  WorkCenterCode | CharField | Related: -
+  WorkCenterName | CharField | Related: -
+  WorkCenterType | CharField | Related: -
+  Mhr_Rate | CharField | Related: -
+  Electricity | CharField | Related: -
+  PPM_SPM | CharField | Related: -
+  PPM | CharField | Related: -
+  BatchQty | CharField | Related: -
+  Oil | CharField | Related: -
+  Proud_Hours | CharField | Related: -
+  Daily_Running_Hr | CharField | Related: -
+  Operator | CharField | Related: -
+
+MODEL: All_Masters.Machine_Work_Center_Group_Model
+  id | BigAutoField | Related: -
+  EnterType | CharField | Related: -
+
+MODEL: All_Masters.WorkCenterTypeGroup_Model
+  id | BigAutoField | Related: -
+  TypeGroup | CharField | Related: -
+  Prod_Wt | CharField | Related: -
+
+MODEL: All_Masters.Cycle_Time_Master_Model
+  id | BigAutoField | Related: -
+  part_no | CharField | Related: -
+  part_desc | CharField | Related: -
+  part_code | CharField | Related: -
+  Plant | CharField | Related: -
+  PartCode | CharField | Related: -
+  MachineType | CharField | Related: -
+  Machine | CharField | Related: -
+  OPTime | CharField | Related: -
+  Load_Unload_Time | CharField | Related: -
+  MO_Time | CharField | Related: -
+  Total_Time | CharField | Related: -
+  Time_in_Minutes | CharField | Related: -
+
+MODEL: All_Masters.Shift_Master_Model
+  id | BigAutoField | Related: -
+  Plant | CharField | Related: -
+  Shift_Name | CharField | Related: -
+  Shift_Prefix | CharField | Related: -
+  Shift_From | CharField | Related: -
+  Shift_Till | CharField | Related: -
+  Break_Name | CharField | Related: -
+  Break_Till | CharField | Related: -
+  Break_Time | CharField | Related: -
+  Total_Hours | CharField | Related: -
+
+MODEL: All_Masters.Add_New_Operator_Model
+  id | BigAutoField | Related: -
+  Department | CharField | Related: -
+  Name | CharField | Related: -
+  Address | CharField | Related: -
+  Contact_No | CharField | Related: -
+  Birth_Date | CharField | Related: -
+  Salary | CharField | Related: -
+  Date_Of_Leaving | CharField | Related: -
+  Aadhar_No | CharField | Related: -
+  Code | CharField | Related: -
+  Designation | CharField | Related: -
+  CorrespondingAddress | CharField | Related: -
+  Type | CharField | Related: -
+  Joining_Sal_Date | CharField | Related: -
+  Contractor | CharField | Related: -
+  DailyWorkHours | CharField | Related: -
+  PanNo | CharField | Related: -
+  BankName | CharField | Related: -
+  BankAccountNo | CharField | Related: -
+  BankIFSC_Code | CharField | Related: -
+
+MODEL: All_Masters.Department_Master_Model
+  id | BigAutoField | Related: -
+  SelectCategory | CharField | Related: -
+  EnterDeptName | CharField | Related: -
+
+MODEL: All_Masters.Department_Category_Master_Model
+  id | BigAutoField | Related: -
+  CategoryName | CharField | Related: -
+
+MODEL: All_Masters.Designation_Api_Model
+  id | BigAutoField | Related: -
+  EnterType | CharField | Related: -
+
+MODEL: All_Masters.Contractor_Api_Model
+  id | BigAutoField | Related: -
+  Plant | CharField | Related: -
+  ContractorName | CharField | Related: -
+  ContactNo | CharField | Related: -
+  GstNo | CharField | Related: -
+  NatureOfService | CharField | Related: -
+  Email | CharField | Related: -
+  RefCode | CharField | Related: -
+  Address | CharField | Related: -
+  PanNo | CharField | Related: -
+  Tds | CharField | Related: -
+  FirName | CharField | Related: -
+
+MODEL: All_Masters.Unit_Conversion_Model
+  id | BigAutoField | Related: -
+  SubGroup | CharField | Related: -
+  Item | CharField | Related: -
+  Unit | CharField | Related: -
+  StockQty | CharField | Related: -
+  StockUnit | CharField | Related: -
+
+MODEL: All_Masters.Contractor_Master_Model
+  id | BigAutoField | Related: -
+  Plant | CharField | Related: -
+  ContractorName | CharField | Related: -
+  ContactNo | CharField | Related: -
+  GstNo | CharField | Related: -
+  NatureOfService | CharField | Related: -
+  Email | CharField | Related: -
+  RefCode | CharField | Related: -
+  Address | CharField | Related: -
+  PanNo | CharField | Related: -
+  Tds | CharField | Related: -
+  FirName | CharField | Related: -
+
+MODEL: All_Masters.Cost_Center_Model
+  id | BigAutoField | Related: -
+  Category_Code | CharField | Related: -
+  Cost_Center_Code | CharField | Related: -
+  Cost_Center_Desc | CharField | Related: -
+
+MODEL: All_Masters.Cost_Center_Master_Add_New_Model
+  id | BigAutoField | Related: -
+  Category_Code | CharField | Related: -
+  Cost_Center_Desc | CharField | Related: -
+
+MODEL: All_Masters.Add_Price_List_Model
+  id | BigAutoField | Related: -
+  Select_Customer | CharField | Related: -
+  Select_Address | CharField | Related: -
+  Price_List_Code | CharField | Related: -
+  Price_List_Name | CharField | Related: -
+  Effective_From_Date | DateField | Related: -
+
+MODEL: All_Masters.Price_List_Entry_Model
+  id | BigAutoField | Related: -
+  Qty | CharField | Related: -
+  Rate | CharField | Related: -
+  Disk | CharField | Related: -
+  Weff_Date | DateField | Related: -
+  Po_No | CharField | Related: -
+  Po_Date | DateField | Related: -
+  Amd_No | CharField | Related: -
+  Amd_Date | DateField | Related: -
+  Po_Line_No | CharField | Related: -
+  Po_Type | CharField | Related: -
+  Cust_Eff_Date | DateField | Related: -
+  Remark | CharField | Related: -
+
+MODEL: All_Masters.Production_Department_Model
+  id | BigAutoField | Related: -
+  Department_Name | CharField | Related: -
+  Short_Name | CharField | Related: -
+
+MODEL: All_Masters.Operation_Master_Model
+  id | BigAutoField | Related: -
+  Std_Otp | CharField | Related: -
+  Operation_Name | CharField | Related: -
+  Prefix | CharField | Related: -
+  Mhr_Rate | CharField | Related: -
+  BomQc | CharField | Related: -
+  ProductionDept | CharField | Related: -
+  MachineType | CharField | Related: -
+  Production_Cycle_Time | CharField | Related: -
+  Stop_Mc_Booking | CharField | Related: -
+  Per_Day_Prod_Qty | CharField | Related: -
+
+MODEL: All_Masters.Std_Routing_Model
+  id | BigAutoField | Related: -
+  Std_Routing_No | CharField | Related: -
+  Op_No | CharField | Related: -
+  Op_Name | CharField | Related: -
+  Part_Type | CharField | Related: -
+  Wip_Wt | CharField | Related: -
+  Op_Type | CharField | Related: -
+  QC | CharField | Related: -
+  Ass_Prod | CharField | Related: -
+  Part_Code | CharField | Related: -
+
+MODEL: All_Masters.Bom_Item_Group_Model
+  id | BigAutoField | Related: -
+  Bom_Item_Group | CharField | Related: -
+  Item | CharField | Related: -
+  Qty | CharField | Related: -
+
+MODEL: All_Masters.Tool
+  id | BigAutoField | Related: -
+  name | CharField | Related: -
+  code | CharField | Related: -
+
+MODEL: All_Masters.GSTNumber
+  id | BigAutoField | Related: -
+  gst_number | CharField | Related: -
+
+MODEL: All_Masters.Item
+  id | BigAutoField | Related: -
+  type | CharField | Related: -
+  Name | CharField | Related: -
+  Address_Line_1 | CharField | Related: -
+  Region | CharField | Related: -
+  PAN_NO | CharField | Related: -
+  PAN_Type | CharField | Related: -
+  State_Code | CharField | Related: -
+  GST_Tax_Code | CharField | Related: -
+  Email_Id | CharField | Related: -
+  Contact_No | CharField | Related: -
+  TCS | CharField | Related: -
+  Insurance_Policy_No | CharField | Related: -
+  Subcon_Challan | CharField | Related: -
+  GL | CharField | Related: -
+  number | CharField | Related: -
+  Payment_Term | CharField | Related: -
+  Country | CharField | Related: -
+  Currency | CharField | Related: -
+  Pin_Code | CharField | Related: -
+  City | CharField | Related: -
+  TDS_Rate | CharField | Related: -
+  GST_No | CharField | Related: -
+  GST_No2 | CharField | Related: -
+  Invoice_Type | CharField | Related: -
+  CIN_No | CharField | Related: -
+  Website | CharField | Related: -
+  Incoterms | CharField | Related: -
+  Insurance_Policy_Expiry_Date | CharField | Related: -
+  VAT_TIN | CharField | Related: -
+  Montly_Sale | CharField | Related: -
+  Sector | CharField | Related: -
+  Group | CharField | Related: -
+  Distance | CharField | Related: -
+  Vendor_Code | CharField | Related: -
+  Legal_Name_GST | CharField | Related: -
+  Cust_Short_Name | CharField | Related: -
+  MSME_Type | CharField | Related: -
+  MSME_No | CharField | Related: -
+  LUT_No | CharField | Related: -
+  ISO | CharField | Related: -
+  QMSC_Code | CharField | Related: -
+  QMSC_Date | CharField | Related: -
+  Active | CharField | Related: -
+  Std_Packing | CharField | Related: -
+  Old_ERP_Code | CharField | Related: -
+  Delivery_Lead_Time | CharField | Related: -
+  EORI_No | CharField | Related: -
+  Montly_Purchase | CharField | Related: -
+  Discount_Per | CharField | Related: -
+  created_by | ForeignKey | Related: auth.User
+  is_verified | BooleanField | Related: -
+
+MODEL: All_Masters.Buyer_Contact
+  id | BigAutoField | Related: -
+  item | ForeignKey | Related: All_Masters.Item
+  Person_Name | CharField | Related: -
+  Contact_No | CharField | Related: -
+  Email | CharField | Related: -
+  Department | CharField | Related: -
+  Designation | CharField | Related: -
+  Birth_Date | CharField | Related: -
+
+MODEL: All_Masters.Bank_Details
+  id | BigAutoField | Related: -
+  item | ForeignKey | Related: All_Masters.Item
+  Account_Holder_name | CharField | Related: -
+  Bank_Name | CharField | Related: -
+  Branch_Name | CharField | Related: -
+  Bank_Account | CharField | Related: -
+  IFSC_Code | CharField | Related: -
+
+MODEL: All_Masters.BOMItem
+  id | BigAutoField | Related: -
+  item | ForeignKey | Related: All_Masters.ItemTable
+  OPNo | CharField | Related: -
+  PartCode | CharField | Related: -
+  BOMPartType | CharField | Related: -
+  BomPartCode | CharField | Related: -
+  QtyKg | CharField | Related: -
+  ScrapCode | CharField | Related: -
+  ScracpQty | CharField | Related: -
+  QC | BooleanField | Related: -
+  AssProd | CharField | Related: -
+  ProdQty | CharField | Related: -
+  WipWt | CharField | Related: -
+  WipRate | CharField | Related: -
+  PieceRate | CharField | Related: -
+  OPRate | CharField | Related: -
+  Operation | CharField | Related: -
+  BomPartDesc | CharField | Related: -
+
+MODEL: All_Masters.BOM_ItemPartMaster
+  id | BigAutoField | Related: -
+  item | ForeignKey | Related: All_Masters.ItemTable
+  Operation | CharField | Related: -
+  PartCode | CharField | Related: -
+
+MODEL: All_Masters.PartCode
+  id | BigAutoField | Related: -
+  name | CharField | Related: -
+  prefix | CharField | Related: -
+  part_code | CharField | Related: -
+
+MODEL: All_Masters.ItemTransaction
+  id | BigAutoField | Related: -
+  supplier | ForeignKey | Related: All_Masters.Item
+  part_no | CharField | Related: -
+  ItemDescription | CharField | Related: -
+  ItemSize | CharField | Related: -
+  Rate | CharField | Related: -
+  Disc | CharField | Related: -
+  Qty | CharField | Related: -
+  Unit | CharField | Related: -
+  Particular | CharField | Related: -
+  MakeMillName | CharField | Related: -
+  DeliveryDate | DateField | Related: -
+  PartCode | CharField | Related: -
+
+MODEL: All_Masters.ItemTransaction2
+  id | BigAutoField | Related: -
+  supplier | ForeignKey | Related: All_Masters.Item
+  part_no | CharField | Related: -
+  ItemDescription | CharField | Related: -
+  PartCode | CharField | Related: -
+  Out | DecimalField | Related: -
+  Inn | DecimalField | Related: -
+  Rate | DecimalField | Related: -
+  RType | CharField | Related: -
+  Disc | DecimalField | Related: -
+  PoQty | DecimalField | Related: -
+  Unit | CharField | Related: -
+  ParticularProcess | CharField | Related: -
+
+MODEL: All_Masters.ToolManagement
+  id | BigAutoField | Related: -
+  bom_item | ForeignKey | Related: All_Masters.BOMItem
+  tool_item | CharField | Related: -
+  tool_life | CharField | Related: -
+  no_of_resharpening | CharField | Related: -
+  total | CharField | Related: -
+
+MODEL: Production.ScrapRejection
+  id | BigAutoField | Related: -
+  series | CharField | Related: -
+  transaction_type | CharField | Related: -
+  scrap_rejection_no | CharField | Related: -
+  scrap_rejection_date | CharField | Related: -
+  item_no_code | CharField | Related: -
+  heat_no_stock | CharField | Related: -
+  scrap_rejection_qty | CharField | Related: -
+  scrap_rejection_remark | CharField | Related: -
+  reject_reason | CharField | Related: -
+  cust_supp | CharField | Related: -
+  scrap_rej_item | CharField | Related: -
+  scrap_qty | CharField | Related: -
+
+MODEL: Production.MachineIdleTime
+  id | BigAutoField | Related: -
+  idle_reason | CharField | Related: -
+  from_time | CharField | Related: -
+  to_time | CharField | Related: -
+  total_time | CharField | Related: -
+  supervisor_operator | CharField | Related: -
+  setting_part | CharField | Related: -
+  remark | CharField | Related: -
+
+MODEL: Production.ProductionEntry
+  id | BigAutoField | Related: -
+  Series | CharField | Related: -
+  General | CharField | Related: -
+  MachineDowntime | CharField | Related: -
+  Prod_no | CharField | Related: -
+  contractor | CharField | Related: -
+  unit_machine | CharField | Related: -
+  item | CharField | Related: -
+  operation | CharField | Related: -
+  prod_qty | CharField | Related: -
+  Date | CharField | Related: -
+  Time | CharField | Related: -
+  Supervisor | CharField | Related: -
+  machine_speed | CharField | Related: -
+  Helper | CharField | Related: -
+  ParentOperation | CharField | Related: -
+  ProdTime | CharField | Related: -
+  shift | CharField | Related: -
+  operator | CharField | Related: -
+  lot_no | CharField | Related: -
+  rework_qty | CharField | Related: -
+  reject_qty | CharField | Related: -
+  raw_material | CharField | Related: -
+  shift_from | CharField | Related: -
+  shift_to | CharField | Related: -
+  break_from | CharField | Related: -
+  break_to | CharField | Related: -
+  break_total | CharField | Related: -
+  shift_time | CharField | Related: -
+  prod_time | CharField | Related: -
+  avail_time | CharField | Related: -
+  cycle_time | CharField | Related: -
+  op_time | CharField | Related: -
+  lu_time | CharField | Related: -
+  mo_time | CharField | Related: -
+  total_time | CharField | Related: -
+  electricity_start_unit | CharField | Related: -
+  electricity_end_unit | CharField | Related: -
+  electricity_total_unit | CharField | Related: -
+  scrap_end_piece_qty | CharField | Related: -
+  scrap_qty | CharField | Related: -
+  scrap_end_remark | CharField | Related: -
+  mill_name | CharField | Related: -
+  remark | CharField | Related: -
+  target_qty | CharField | Related: -
+  production_hours | CharField | Related: -
+  idle_hours | CharField | Related: -
+  actual_hours | CharField | Related: -
+  Rework_Description | CharField | Related: -
+  ReworkQty | CharField | Related: -
+  Reject_Description | CharField | Related: -
+  Reject_Quantity | CharField | Related: -
+  ItemCode | CharField | Related: -
+  ItemDescription | CharField | Related: -
+
+MODEL: Production.MachineIdleTime2
+  id | BigAutoField | Related: -
+  idle_reason | CharField | Related: -
+  from_time | CharField | Related: -
+  to_time | CharField | Related: -
+  total_time | CharField | Related: -
+  supervisor_operator | CharField | Related: -
+  setting_part | CharField | Related: -
+  remark | CharField | Related: -
+
+MODEL: Production.ProductionEntry2
+  id | BigAutoField | Related: -
+  ReworkNo | CharField | Related: -
+  ReworkDate | CharField | Related: -
+  Reworktime | CharField | Related: -
+  shift | CharField | Related: -
+  contractor | CharField | Related: -
+  Supervisor | CharField | Related: -
+  operator | CharField | Related: -
+  ItemCode | CharField | Related: -
+  PartCode | CharField | Related: -
+  HeatNo | CharField | Related: -
+  unit_machine | CharField | Related: -
+  ProdTime | CharField | Related: -
+  ReworktoOk | CharField | Related: -
+  ProductionHours | CharField | Related: -
+  IdleHours | CharField | Related: -
+  ActualHours | CharField | Related: -
+  shift_from | CharField | Related: -
+  shift_till | CharField | Related: -
+  break_from | CharField | Related: -
+  break_till | CharField | Related: -
+  total | CharField | Related: -
+  op_time | CharField | Related: -
+  lu_time | CharField | Related: -
+  mo_time | CharField | Related: -
+  total_time | CharField | Related: -
+  target_qty | CharField | Related: -
+  target_qty_hours | CharField | Related: -
+  ReasonForRework | CharField | Related: -
+
+MODEL: Production.ProductDetail2
+  id | BigAutoField | Related: -
+  Plant | CharField | Related: -
+  series | CharField | Related: -
+  rework_no | CharField | Related: -
+  rework_date | CharField | Related: -
+  rework_time | CharField | Related: -
+  machine | CharField | Related: -
+  work_order | CharField | Related: -
+  item_code | CharField | Related: -
+  part_code | CharField | Related: -
+  heat_code | CharField | Related: -
+  rework_to_ok_qty | CharField | Related: -
+  reject_to_ok_qty | CharField | Related: -
+  change_fg | CharField | Related: -
+  part_code2 | CharField | Related: -
+  heat_code2 | CharField | Related: -
+  reason_for_rework | CharField | Related: -
+  quality_remark | CharField | Related: -
+  operator | CharField | Related: -
+  user | ForeignKey | Related: auth.User
+
+MODEL: Production.Item2
+  id | BigAutoField | Related: -
+  product_detail | ForeignKey | Related: Production.ProductDetail2
+  item_desc | CharField | Related: -
+  heat_code | CharField | Related: -
+  rework_to_ok_qty | CharField | Related: -
+  reject_to_ok_qty | CharField | Related: -
+  rework_to_reject_qty | CharField | Related: -
+
+MODEL: Production.ConsumptionDetails
+  id | BigAutoField | Related: -
+  product_detail | ForeignKey | Related: Production.ProductDetail2
+  item_desc | CharField | Related: -
+  heat_code | CharField | Related: -
+  qty | CharField | Related: -
+
+MODEL: Production.AssemblyProductionDetails
+  id | BigAutoField | Related: -
+  Plant | CharField | Related: -
+  series | CharField | Related: -
+  General | CharField | Related: -
+  Prod_no | CharField | Related: -
+  Date | CharField | Related: -
+  Time | CharField | Related: -
+  shift | CharField | Related: -
+  contractor | CharField | Related: -
+  Supervisor | CharField | Related: -
+  operator | CharField | Related: -
+  unit_machine | CharField | Related: -
+  Helper | CharField | Related: -
+  FGItem | CharField | Related: -
+  operation | CharField | Related: -
+  BOM | CharField | Related: -
+  Heat_Lot_No | CharField | Related: -
+  ProdQty | CharField | Related: -
+  ProdTime | CharField | Related: -
+  Rework_Qty | CharField | Related: -
+  Reject_Qty | CharField | Related: -
+  Change_Produced_Qty | CharField | Related: -
+  ShiftFrom | CharField | Related: -
+  ShiftTo | CharField | Related: -
+  BreakFrom | CharField | Related: -
+  BreakTo | CharField | Related: -
+  BreakTotal | CharField | Related: -
+  shiftTime | CharField | Related: -
+  cycleTime | CharField | Related: -
+  OpTime | CharField | Related: -
+  LuTime | CharField | Related: -
+  MoTime | CharField | Related: -
+  TotalTime | CharField | Related: -
+  ScrapEndPieceCode | CharField | Related: -
+  ScrapEndPieceQty | CharField | Related: -
+  ScrapEndPieceRemark | CharField | Related: -
+  BomScrapCode | CharField | Related: -
+  BomScrapWt | CharField | Related: -
+  StdScracpQty | CharField | Related: -
+  Remark | CharField | Related: -
+  TargetQty | CharField | Related: -
+  Prod | CharField | Related: -
+  ProductionHours | CharField | Related: -
+  IdleHours | CharField | Related: -
+  ActualHours | CharField | Related: -
+
+MODEL: Production.MachineIdleTimeAss
+  id | BigAutoField | Related: -
+  product_detail | ForeignKey | Related: Production.AssemblyProductionDetails
+  idle_reason | CharField | Related: -
+  from_time | CharField | Related: -
+  to_time | CharField | Related: -
+  total_time | CharField | Related: -
+  supervisor_operator | CharField | Related: -
+  setting_part | CharField | Related: -
+  remark | CharField | Related: -
+
+MODEL: Production.ItemStockDetails
+  id | BigAutoField | Related: -
+  product_detail | ForeignKey | Related: Production.AssemblyProductionDetails
+  Item_Group | CharField | Related: -
+  Alt_Item | CharField | Related: -
+  Item_No | CharField | Related: -
+  Item_Code | CharField | Related: -
+  Desc | CharField | Related: -
+  Bom_Qty | CharField | Related: -
+  Reg_Qty | CharField | Related: -
+  Stock | CharField | Related: -
+
+MODEL: Production.ReworkReason
+  id | BigAutoField | Related: -
+  product_detail | ForeignKey | Related: Production.AssemblyProductionDetails
+  Description | CharField | Related: -
+  Qty | CharField | Related: -
+
+MODEL: Production.RejectReason
+  id | BigAutoField | Related: -
+  product_detail | ForeignKey | Related: Production.AssemblyProductionDetails
+  Description | CharField | Related: -
+  Qty | CharField | Related: -
+
+MODEL: Production.ReworkReason2
+  id | BigAutoField | Related: -
+  Description | CharField | Related: -
+  ParentCode | CharField | Related: -
+
+MODEL: Production.RejectReason2
+  id | BigAutoField | Related: -
+  Description | CharField | Related: -
+  ParentCode | CharField | Related: -
+
+MODEL: Production.ProductionRecord
+  id | BigAutoField | Related: -
+  date | DateField | Related: -
+  machine | CharField | Related: -
+  shift | CharField | Related: -
+  item_name | CharField | Related: -
+  total_production_qty | IntegerField | Related: -
+  total_production_hours | FloatField | Related: -
+  total_breakdown_hours | FloatField | Related: -
+  contractor_name | CharField | Related: -
+  downtime_reason | TextField | Related: -
+  note | TextField | Related: -
+  job_no | CharField | Related: -
+  item_rate | DecimalField | Related: -
+  shift_target_qty | IntegerField | Related: -
+  machine_rate_per_hr | DecimalField | Related: -
+  prod_amt | DecimalField | Related: -
+  bd_amt | DecimalField | Related: -
+  efficiency | FloatField | Related: -
+
+MODEL: Production.FGScrapDetails
+  id | BigAutoField | Related: -
+  Plant | CharField | Related: -
+  Series | CharField | Related: -
+  NoteType | CharField | Related: -
+  NoteNo | CharField | Related: -
+  NoteDate | CharField | Related: -
+  ItemCode | CharField | Related: -
+  PartCode | CharField | Related: -
+  Stock | CharField | Related: -
+  Rework | CharField | Related: -
+  Reject | CharField | Related: -
+  ScrapReason | CharField | Related: -
+  ReworkScrapRemark | CharField | Related: -
+  RejectScrapRemark | CharField | Related: -
+  ScrapItemCode | CharField | Related: -
+  ScrapWt | CharField | Related: -
+  created_by | ForeignKey | Related: auth.User
+  is_verified | BooleanField | Related: -
+
+MODEL: Production.FGScrapItem
+  id | BigAutoField | Related: -
+  ItemDesc | ForeignKey | Related: Production.FGScrapDetails
+  ItemDescription | CharField | Related: -
+  HeatCode | CharField | Related: -
+  ReworkQty | CharField | Related: -
+  Reason | CharField | Related: -
+  RejectQty | CharField | Related: -
+  Reason2 | CharField | Related: -
+  ScrapWt | CharField | Related: -
+
+MODEL: Production.ScrapLineRejectionNote
+  id | BigAutoField | Related: -
+  Plant | CharField | Related: -
+  Series | CharField | Related: -
+  TrnType | CharField | Related: -
+  ScrapRejectionNo | CharField | Related: -
+  ScrapRejectionNoteDate | CharField | Related: -
+  ItemNo | CharField | Related: -
+  HeatCode | CharField | Related: -
+  ScrapRejectionQty | CharField | Related: -
+  ScrapRejectRemark | CharField | Related: -
+  RejectReason | CharField | Related: -
+  cust_SuppName | CharField | Related: -
+  ScrapRejectionItem | CharField | Related: -
+  ScrapQty | CharField | Related: -
+  created_by | ForeignKey | Related: auth.User
+  is_verified | BooleanField | Related: -
+
+MODEL: Production.ScrapLineRejectionNoteDetails
+  id | BigAutoField | Related: -
+  ItemDesc | ForeignKey | Related: Production.ScrapLineRejectionNote
+  ItemNo | CharField | Related: -
+  ScrapRejectionQty | CharField | Related: -
+  ReasonNote | CharField | Related: -
+  RejectReason | CharField | Related: -
+  ScrapRejectionItem | CharField | Related: -
+  ScrapQty | CharField | Related: -
+
+MODEL: Production.WorkOrderEntry
+  id | BigAutoField | Related: -
+  wo_series | CharField | Related: -
+  wo_no | CharField | Related: -
+  customer | CharField | Related: -
+  wo_type | CharField | Related: -
+  wo_date | DateField | Related: -
+  Purchase_order_detail | CharField | Related: -
+  schedule_month | CharField | Related: -
+  target_date | DateField | Related: -
+  item | CharField | Related: -
+
+MODEL: Production.NewWorkOrderItem
+  id | BigAutoField | Related: -
+  Work_Order_detail | ForeignKey | Related: Production.WorkOrderEntry
+  Purchase_order_detail | CharField | Related: -
+  item | CharField | Related: -
+  Description | CharField | Related: -
+  SO_Sch_Qty | CharField | Related: -
+  Bal_Qty | CharField | Related: -
+  Work_Order_Qty | CharField | Related: -
+  Remark | CharField | Related: -
+  Machine | CharField | Related: -
+  Shift | CharField | Related: -
+  Process | CharField | Related: -
+  Raw_Material | CharField | Related: -
+
+MODEL: Purchase.PoInfo
+  id | BigAutoField | Related: -
+  PoNo | CharField | Related: -
+  EnquiryNo | CharField | Related: -
+  QuotNo | CharField | Related: -
+  PaymentTerms | CharField | Related: -
+  DeliveryDate | DateField | Related: -
+  AMC_PO | CharField | Related: -
+  ModeOfShipment | CharField | Related: -
+  PreparedBy | CharField | Related: -
+  PoNote | CharField | Related: -
+  PoSpecification | CharField | Related: -
+  PoDate | DateField | Related: -
+  EnquiryDate | DateField | Related: -
+  QuotDate | DateField | Related: -
+  PaymentRemark | CharField | Related: -
+  DeliveryType | CharField | Related: -
+  DeliveryNote | CharField | Related: -
+  IndentNo | CharField | Related: -
+  ApprovedBy | CharField | Related: -
+  InspectionTerms | CharField | Related: -
+  PF_Charges | CharField | Related: -
+  Time | TimeField | Related: -
+  PoFor | CharField | Related: -
+  Freight | CharField | Related: -
+  PoRateType | CharField | Related: -
+  ContactPerson | CharField | Related: -
+  PoValidityDate | DateField | Related: -
+  PoEffectiveDate | DateField | Related: -
+  TransportName | CharField | Related: -
+  PoValidity_WarrantyTerm | CharField | Related: -
+  GstTaxes | CharField | Related: -
+
+MODEL: Purchase.JwPoInfo
+  id | BigAutoField | Related: -
+  PoNo | CharField | Related: -
+  PaymentTerm | CharField | Related: -
+  QuotNo | CharField | Related: -
+  Delivery | DateField | Related: -
+  PoValidityDate | DateField | Related: -
+  PoNote | CharField | Related: -
+  GST | CharField | Related: -
+  PoDate | DateField | Related: -
+  PaymentRemark | CharField | Related: -
+  QuotationDate | DateField | Related: -
+  freight | CharField | Related: -
+  ContactPersion | CharField | Related: -
+  PF_Charges | CharField | Related: -
+  PoRateType | CharField | Related: -
+
+MODEL: Purchase.JwItemDetail
+  id | BigAutoField | Related: -
+  SelectItem | CharField | Related: -
+  ItemDescription | CharField | Related: -
+  Out | CharField | Related: -
+  In | CharField | Related: -
+  Rate | CharField | Related: -
+  RType | CharField | Related: -
+  Disc | CharField | Related: -
+  PoQty | CharField | Related: -
+  Unit | CharField | Related: -
+  Particular_Process | CharField | Related: -
+
+MODEL: Purchase.JwShipAdd
+  id | BigAutoField | Related: -
+  ShiptoAdd | CharField | Related: -
+  ContactDetail | CharField | Related: -
+  ProjectName | CharField | Related: -
+  CRName | CharField | Related: -
+  SoNo | CharField | Related: -
+
+MODEL: Purchase.Quote_Comparison_Statement
+  id | BigAutoField | Related: -
+  SelectRFQ | CharField | Related: -
+  Item | CharField | Related: -
+  Make | CharField | Related: -
+  MinPurchQty | CharField | Related: -
+  OtherCharges | CharField | Related: -
+  PaymentTerms | CharField | Related: -
+  Date | CharField | Related: -
+  Supplier | CharField | Related: -
+  UOM | CharField | Related: -
+  TaxApplicable | CharField | Related: -
+  RemarkDetails | CharField | Related: -
+  SuppQuotNo | CharField | Related: -
+  BasicRate | CharField | Related: -
+  DeliveryMode | CharField | Related: -
+  QuoteDate | CharField | Related: -
+  Discount | CharField | Related: -
+  DeliveryTime | CharField | Related: -
+
+MODEL: Purchase.CodeGenerator
+  id | BigAutoField | Related: -
+  field | CharField | Related: -
+  year | IntegerField | Related: -
+  last_code | IntegerField | Related: -
+  PoNo | CharField | Related: -
+  EnquiryNo | CharField | Related: -
+  QuotNo | CharField | Related: -
+  PaymentTerms | CharField | Related: -
+  DeliveryDate | DateField | Related: -
+  AMC_PO | CharField | Related: -
+  ModeOfShipment | CharField | Related: -
+  PreparedBy | CharField | Related: -
+  PoNote | CharField | Related: -
+  PoSpecification | CharField | Related: -
+  PoDate | DateField | Related: -
+  EnquiryDate | DateField | Related: -
+  QuotDate | DateField | Related: -
+  PaymentRemark | CharField | Related: -
+  DeliveryType | CharField | Related: -
+  DeliveryNote | CharField | Related: -
+  IndentNo | CharField | Related: -
+  ApprovedBy | CharField | Related: -
+  InspectionTerms | CharField | Related: -
+  PF_Charges | CharField | Related: -
+  Time | TimeField | Related: -
+  PoFor | CharField | Related: -
+  Freight | CharField | Related: -
+  PoRateType | CharField | Related: -
+  ContactPerson | CharField | Related: -
+  PoValidityDate | DateField | Related: -
+  PoEffectiveDate | DateField | Related: -
+  TransportName | CharField | Related: -
+  PoValidity_WarrantyTerm | CharField | Related: -
+  GstTaxes | CharField | Related: -
+
+MODEL: Purchase.PurchaseOrder
+  id | BigAutoField | Related: -
+  POType | CharField | Related: -
+  Plant | CharField | Related: -
+  Series | CharField | Related: -
+  Supplier | CharField | Related: -
+  PoNo | CharField | Related: -
+  PaymentTerm | CharField | Related: -
+  QuotNo | CharField | Related: -
+  Delivery | DateField | Related: -
+  PoValidityDate | DateField | Related: -
+  PoNote | CharField | Related: -
+  GST | CharField | Related: -
+  PoDate | DateField | Related: -
+  PaymentRemark | CharField | Related: -
+  QuotationDate | DateField | Related: -
+  freight | CharField | Related: -
+  ContactPersion | CharField | Related: -
+  PF_Charges | CharField | Related: -
+  PoRateType | CharField | Related: -
+
+MODEL: Purchase.PurchaseNewIndent
+  id | BigAutoField | Related: -
+  PoNo | CharField | Related: -
+  PaymentTerm | CharField | Related: -
+  QuotNo | CharField | Related: -
+  Delivery | DateField | Related: -
+  PoValidityDate | DateField | Related: -
+  PoNote | CharField | Related: -
+  GST | CharField | Related: -
+  PoDate | DateField | Related: -
+  PaymentRemark | CharField | Related: -
+  QuotationDate | DateField | Related: -
+  freight | CharField | Related: -
+  ContactPersion | CharField | Related: -
+  PF_Charges | CharField | Related: -
+  PoRateType | CharField | Related: -
+
+MODEL: Purchase.MYDetail
+  id | BigAutoField | Related: -
+  Item | CharField | Related: -
+  ItemDescription | CharField | Related: -
+  ItemSize | CharField | Related: -
+  Rate | CharField | Related: -
+  Disc | CharField | Related: -
+  Qty | CharField | Related: -
+  Unit | CharField | Related: -
+  Particular | CharField | Related: -
+  Mill_Name | CharField | Related: -
+  DeliveryDt | DateField | Related: -
+
+MODEL: Purchase.ItemDetail
+  id | BigAutoField | Related: -
+  Item | CharField | Related: -
+  ItemDescription | CharField | Related: -
+  ItemSize | CharField | Related: -
+  Rate | CharField | Related: -
+  Disc | CharField | Related: -
+  Qty | CharField | Related: -
+  Unit | CharField | Related: -
+  Particular | CharField | Related: -
+  Mill_Name | CharField | Related: -
+  DeliveryDt | DateField | Related: -
+
+MODEL: Purchase.GSTDetails
+  id | BigAutoField | Related: -
+  ItemCode | CharField | Related: -
+  HSN | CharField | Related: -
+  Rate | DecimalField | Related: -
+  Qty | IntegerField | Related: -
+  SubTotal | DecimalField | Related: -
+  Discount | DecimalField | Related: -
+  Packing | DecimalField | Related: -
+  Transport | DecimalField | Related: -
+  ToolAmort | DecimalField | Related: -
+  AssValue | DecimalField | Related: -
+  CGST | DecimalField | Related: -
+  SGST | DecimalField | Related: -
+  IGST | DecimalField | Related: -
+  Vat | DecimalField | Related: -
+  Cess | DecimalField | Related: -
+  Total | DecimalField | Related: -
+
+MODEL: Purchase.ItemDetailsOther
+  id | BigAutoField | Related: -
+  ItemNo | CharField | Related: -
+  CPC_Code | CharField | Related: -
+
+MODEL: Purchase.ScheduleLine
+  id | BigAutoField | Related: -
+  ItemCode | CharField | Related: -
+  Description | CharField | Related: -
+  TotalQty | CharField | Related: -
+  Date1 | CharField | Related: -
+  Qty1 | CharField | Related: -
+  Date2 | CharField | Related: -
+  Qty2 | CharField | Related: -
+  Date3 | CharField | Related: -
+  Qty3 | CharField | Related: -
+  Date4 | CharField | Related: -
+  Qty4 | CharField | Related: -
+  Date5 | CharField | Related: -
+  Qty5 | CharField | Related: -
+  Date6 | CharField | Related: -
+  Qty6 | CharField | Related: -
+  Date7 | CharField | Related: -
+  Qty7 | CharField | Related: -
+  Date8 | CharField | Related: -
+  Qty8 | CharField | Related: -
+  Date9 | CharField | Related: -
+  Qty9 | CharField | Related: -
+  Date10 | CharField | Related: -
+  Qty10 | CharField | Related: -
+
+MODEL: Purchase.ShipToAdd
+  id | BigAutoField | Related: -
+  Ship_To_Add | CharField | Related: -
+  ShipToContactDetails | CharField | Related: -
+  Reference | CharField | Related: -
+
+MODEL: Purchase.PurchasePO
+  id | BigAutoField | Related: -
+  field | CharField | Related: -
+  PoNo | CharField | Related: -
+  EnquiryNo | CharField | Related: -
+  Type | CharField | Related: -
+  Plant | CharField | Related: -
+  Series | CharField | Related: -
+  Supplier | CharField | Related: -
+  CodeNo | CharField | Related: -
+  QuotNo | CharField | Related: -
+  PaymentTerms | CharField | Related: -
+  DeliveryDate | DateField | Related: -
+  AMC_PO | CharField | Related: -
+  ModeOfShipment | CharField | Related: -
+  PreparedBy | CharField | Related: -
+  PoNote | CharField | Related: -
+  PoSpecification | CharField | Related: -
+  PoDate | DateField | Related: -
+  EnquiryDate | DateField | Related: -
+  QuotDate | DateField | Related: -
+  PaymentRemark | CharField | Related: -
+  DeliveryType | CharField | Related: -
+  DeliveryNote | CharField | Related: -
+  IndentNo | CharField | Related: -
+  ApprovedBy | CharField | Related: -
+  InspectionTerms | CharField | Related: -
+  PF_Charges | CharField | Related: -
+  Time | CharField | Related: -
+  PoFor | CharField | Related: -
+  Freight | CharField | Related: -
+  PoRateType | CharField | Related: -
+  ContactPerson | CharField | Related: -
+  PoValidityDate | DateField | Related: -
+  PoEffectiveDate | DateField | Related: -
+  TransportName | CharField | Related: -
+  PoValidity_WarrantyTerm | CharField | Related: -
+  GstTaxes | CharField | Related: -
+  TOC_AssableValue | DecimalField | Related: -
+  TOC_PackCharges | DecimalField | Related: -
+  TOC_TransportCost | DecimalField | Related: -
+  TOC_Insurance | DecimalField | Related: -
+  TOC_InstallationCharges | DecimalField | Related: -
+  TOC_CGST | DecimalField | Related: -
+  TOC_SGST | DecimalField | Related: -
+  TOC_IGST | DecimalField | Related: -
+  TOC_VAT | DecimalField | Related: -
+  TOC_CESS | DecimalField | Related: -
+  TOC_TDS | DecimalField | Related: -
+  GR_Total | DecimalField | Related: -
+  Approved_Status | CharField | Related: -
+  created_by | ForeignKey | Related: auth.User
+  is_verified | BooleanField | Related: -
+
+MODEL: Purchase.Item
+  id | BigAutoField | Related: -
+  item_code | CharField | Related: -
+  description | CharField | Related: -
+  quantity | IntegerField | Related: -
+  unit_price | DecimalField | Related: -
+  total_price | DecimalField | Related: -
+
+MODEL: Purchase.Indent
+  id | BigAutoField | Related: -
+  Plant | CharField | Related: -
+  Series | CharField | Related: -
+  IndentNo | CharField | Related: -
+  Date | CharField | Related: -
+  Time | CharField | Related: -
+  Category | CharField | Related: -
+  CPCCode | CharField | Related: -
+  WorkOrder | CharField | Related: -
+  Remark | CharField | Related: -
+  Auth | CharField | Related: -
+
+MODEL: Purchase.New_Indent
+  id | BigAutoField | Related: -
+  New_Indent_Detail | ForeignKey | Related: Purchase.Indent
+  ItemNoCpcCode | CharField | Related: -
+  Description | CharField | Related: -
+  Unit | CharField | Related: -
+  MachineAndDepartment | CharField | Related: -
+  Qty | CharField | Related: -
+  Type | CharField | Related: -
+  Remark | CharField | Related: -
+  UseFor | CharField | Related: -
+  MoRef | CharField | Related: -
+  SchDate | CharField | Related: -
+
+MODEL: Purchase.ItemTransaction2
+  id | BigAutoField | Related: -
+  supplier | ForeignKey | Related: Purchase.Item
+  part_no | CharField | Related: -
+  ItemDescription | CharField | Related: -
+  PartCode | CharField | Related: -
+  Out | DecimalField | Related: -
+  Inn | DecimalField | Related: -
+  Rate | DecimalField | Related: -
+  RType | CharField | Related: -
+  Disc | DecimalField | Related: -
+  PoQty | DecimalField | Related: -
+  Unit | CharField | Related: -
+  ParticularProcess | CharField | Related: -
+
+MODEL: Purchase.NewJobWorkItemDetails
+  id | BigAutoField | Related: -
+  purchase_order | ForeignKey | Related: Purchase.PurchasePO
+  ItemName | CharField | Related: -
+  item_type | CharField | Related: -
+  ItemDescription | CharField | Related: -
+  OutAndInPart | CharField | Related: -
+  Rate | CharField | Related: -
+  Disc | CharField | Related: -
+  Qty | CharField | Related: -
+  Unit | CharField | Related: -
+  Particular | CharField | Related: -
+  Version | CharField | Related: -
+  ItemStatus | CharField | Related: -
+  CSCode | CharField | Related: -
+  Note | CharField | Related: -
+
+MODEL: Purchase.NewJobWorkGstDetails
+  id | BigAutoField | Related: -
+  ItemCode | CharField | Related: -
+  SacCode | CharField | Related: -
+  Rate | CharField | Related: -
+  Qty | CharField | Related: -
+  SubTotal | CharField | Related: -
+  Discount | CharField | Related: -
+  Packing | CharField | Related: -
+  Transport | CharField | Related: -
+  AssValue | CharField | Related: -
+  CGST | CharField | Related: -
+  SGST | CharField | Related: -
+  IGST | CharField | Related: -
+  Total | CharField | Related: -
+
+MODEL: Purchase.NewJobWorkScheduleLine
+  id | BigAutoField | Related: -
+  ItemCode | CharField | Related: -
+  Description | CharField | Related: -
+  TotalQty | CharField | Related: -
+  Date1 | CharField | Related: -
+  Qty1 | CharField | Related: -
+  Date2 | CharField | Related: -
+  Qty2 | CharField | Related: -
+  Date3 | CharField | Related: -
+  Qty3 | CharField | Related: -
+  Date4 | CharField | Related: -
+  Qty4 | CharField | Related: -
+
+MODEL: Purchase.NewJobWorkShipToAdd
+  id | BigAutoField | Related: -
+  ShipToAdd | CharField | Related: -
+  ShipToContactDetails | CharField | Related: -
+  ProjectName | CharField | Related: -
+  CRName | CharField | Related: -
+
+MODEL: Purchase.NewJobWorkPoInfo
+  id | BigAutoField | Related: -
+  PoType | CharField | Related: -
+  Plant | CharField | Related: -
+  Series | CharField | Related: -
+  Supplier | CharField | Related: -
+  PoNo | CharField | Related: -
+  PaymentTerm | CharField | Related: -
+  QuotNo | CharField | Related: -
+  Delivery | CharField | Related: -
+  PoValidityDate | CharField | Related: -
+  PoNote | CharField | Related: -
+  GST | CharField | Related: -
+  PoDate | CharField | Related: -
+  PaymentRemark | CharField | Related: -
+  QuotationDate | CharField | Related: -
+  freight | CharField | Related: -
+  ContactPersion | CharField | Related: -
+  PF_Charges | CharField | Related: -
+  PoRateType | CharField | Related: -
+  TOC_AssableValue | CharField | Related: -
+  PackCharges | CharField | Related: -
+  TransportCharges | CharField | Related: -
+  Insurance | CharField | Related: -
+  InstallationCharges | CharField | Related: -
+  OtherCharges | CharField | Related: -
+  CGST | CharField | Related: -
+  SGST | CharField | Related: -
+  IGST | CharField | Related: -
+  TCS | CharField | Related: -
+  GR_Total | CharField | Related: -
+  status | CharField | Related: -
+  approved_by | ForeignKey | Related: auth.User
+  approved_at | DateTimeField | Related: -
+  rejection_reason | TextField | Related: -
+  created_by | ForeignKey | Related: auth.User
+
+MODEL: Purchase.QuotationComparison
+  id | BigAutoField | Related: -
+  select_RFQ | CharField | Related: -
+  item | CharField | Related: -
+  make | CharField | Related: -
+  minimum_purchase_quantity | IntegerField | Related: -
+  other_charges | IntegerField | Related: -
+  payment_terms | CharField | Related: -
+  date | DateField | Related: -
+  supplier | CharField | Related: -
+  uom | CharField | Related: -
+  tax_applicable | CharField | Related: -
+  remark_details | CharField | Related: -
+  supplier_quote_no | CharField | Related: -
+  basic_rate | IntegerField | Related: -
+  delivery_mode | CharField | Related: -
+  quote_date | DateField | Related: -
+  discount | IntegerField | Related: -
+  delivery_time | TimeField | Related: -
+
+MODEL: Purchase.RFQ
+  id | BigAutoField | Related: -
+  rfq_type | CharField | Related: -
+  rfq_no | CharField | Related: -
+  item | CharField | Related: -
+  item_no | CharField | Related: -
+  quantity | DecimalField | Related: -
+  delivery_location | TextField | Related: -
+  payment_term | TextField | Related: -
+  delivery_schedule | TextField | Related: -
+  to_date | DateField | Related: -
+  indent_no | CharField | Related: -
+  unit | CharField | Related: -
+  quality_terms | TextField | Related: -
+  remark_details | TextField | Related: -
+  expected_date | DateField | Related: -
+  project_name | CharField | Related: -
+
+MODEL: Settings.MyModel
+  id | BigAutoField | Related: -
+  user | OneToOneField | Related: auth.User
+  password | CharField | Related: -
+  PlantName | CharField | Related: -
+  Department | CharField | Related: -
+  FullName | CharField | Related: -
+  MobileNo | CharField | Related: -
+
+MODEL: Settings.Module
+  id | BigAutoField | Related: -
+  name | CharField | Related: -
+
+MODEL: Settings.UserPermission
+  id | BigAutoField | Related: -
+  user | ForeignKey | Related: Settings.MyModel
+  module | ForeignKey | Related: Settings.Module
+
+MODEL: Settings.FinancialYear
+  id | BigAutoField | Related: -
+  FyName | CharField | Related: -
+  From_Date | DateField | Related: -
+  To_Date | DateField | Related: -
+  ShortName | CharField | Related: -
+
+MODEL: Settings.ScheduleMonthMaster
+  id | BigAutoField | Related: -
+  month_name | CharField | Related: -
+  from_date | DateField | Related: -
+  to_date | DateField | Related: -
+  month_no | CharField | Related: -
+  year_no | CharField | Related: -
+  w_days | CharField | Related: -
+  user | CharField | Related: -
+
+MODEL: Quality.InwardtestQCinfo
+  id | BigAutoField | Related: -
+  qc_no | CharField | Related: -
+  prod_no | CharField | Related: -
+  item | CharField | Related: -
+  item_des | CharField | Related: -
+  grn | ForeignKey | Related: Store.NewGrnList
+  heat_no | CharField | Related: -
+  opno | CharField | Related: -
+  sample_qty | CharField | Related: -
+  prod_qty | CharField | Related: -
+  qc_qty | CharField | Related: -
+  ok_qty | CharField | Related: -
+  date | DateField | Related: -
+  qc_time | TimeField | Related: -
+  a_u_d_qty | CharField | Related: -
+  drawing_rev_no | CharField | Related: -
+  format_no | CharField | Related: -
+  rev_no | CharField | Related: -
+  rev_date | DateField | Related: -
+  accepted_or_rejected | TextField | Related: -
+  accepted_under_deviation | TextField | Related: -
+  suggestion | TextField | Related: -
+  inspected_by | CharField | Related: -
+  remark | TextField | Related: -
+  non_conformece | TextField | Related: -
+  approved_by | CharField | Related: -
+
+MODEL: Quality.InwardtestDimensional
+  id | BigAutoField | Related: -
+  qc | ForeignKey | Related: Quality.InwardtestQCinfo
+  test_no | CharField | Related: -
+  test_description | CharField | Related: -
+  specification | CharField | Related: -
+  dimensions | CharField | Related: -
+  tol_sub | CharField | Related: -
+  tol_add | CharField | Related: -
+  methods_of_check | CharField | Related: -
+  one | CharField | Related: -
+  two | CharField | Related: -
+  three | CharField | Related: -
+  four | CharField | Related: -
+  five | CharField | Related: -
+  remark | TextField | Related: -
+  actual_observation | CharField | Related: -
+
+MODEL: Quality.Inwardtestvisulainspection
+  id | BigAutoField | Related: -
+  qc | ForeignKey | Related: Quality.InwardtestQCinfo
+  test_no | CharField | Related: -
+  test_description | CharField | Related: -
+  specification | CharField | Related: -
+  methods_of_check | CharField | Related: -
+  one | CharField | Related: -
+  two | CharField | Related: -
+  three | CharField | Related: -
+  four | CharField | Related: -
+  five | CharField | Related: -
+  merge | BooleanField | Related: -
+  remark | TextField | Related: -
+
+MODEL: Quality.InwardtestreworkQty
+  id | BigAutoField | Related: -
+  qc | ForeignKey | Related: Quality.InwardtestQCinfo
+  description | CharField | Related: -
+  qty | CharField | Related: -
+
+MODEL: Quality.InwardtestrejectQty
+  id | BigAutoField | Related: -
+  qc | ForeignKey | Related: Quality.InwardtestQCinfo
+  description | CharField | Related: -
+  qty | CharField | Related: -
+
+MODEL: Quality.SubconJobworkQCInfo
+  id | BigAutoField | Related: -
+  qc | CharField | Related: -
+  qc_date | DateTimeField | Related: -
+  format_no | CharField | Related: -
+  vendor_heat_code | CharField | Related: -
+  vendor_tc_no | CharField | Related: -
+  rev_no | CharField | Related: -
+  lot_accepted_rejected | CharField | Related: -
+  sample_qty | CharField | Related: -
+  rev_date | DateField | Related: -
+  control_plan_no | CharField | Related: -
+  wire_size | CharField | Related: -
+  total_coil | CharField | Related: -
+  coil_from_no | CharField | Related: -
+  coil_to_no | CharField | Related: -
+  heat_no | CharField | Related: -
+  grn_qty | CharField | Related: -
+  qc_pending_qty | CharField | Related: -
+  qc_qty | CharField | Related: -
+  ok_qty | CharField | Related: -
+  rework_qty | CharField | Related: -
+  reject_qty | CharField | Related: -
+  store_qty | CharField | Related: -
+  a_u_d_qty | CharField | Related: -
+  raw_material | CharField | Related: -
+  drawing_rev_no | CharField | Related: -
+  lab_mill_tc_no | CharField | Related: -
+  lab_mill_tc_name | CharField | Related: -
+  lab_mill_tc_date | DateField | Related: -
+  remark | TextField | Related: -
+  grn_57F4_no | CharField | Related: -
+  grn_57F4_date | DateField | Related: -
+  vendor | CharField | Related: -
+  item | CharField | Related: -
+
+MODEL: Quality.SubconJobworkDimensional
+  id | BigAutoField | Related: -
+  qc | ForeignKey | Related: Quality.SubconJobworkQCInfo
+  test_no | CharField | Related: -
+  test_description | CharField | Related: -
+  specification | CharField | Related: -
+  dimensions | CharField | Related: -
+  tol_sub | CharField | Related: -
+  tol_add | CharField | Related: -
+  methods_of_check | CharField | Related: -
+  one | CharField | Related: -
+  two | CharField | Related: -
+  three | CharField | Related: -
+  four | CharField | Related: -
+  five | CharField | Related: -
+  remark | TextField | Related: -
+
+MODEL: Quality.SubconJobworkvisulainspection
+  id | BigAutoField | Related: -
+  qc | ForeignKey | Related: Quality.SubconJobworkQCInfo
+  test_no | CharField | Related: -
+  test_description | CharField | Related: -
+  specification | CharField | Related: -
+  methods_of_check | CharField | Related: -
+  one | CharField | Related: -
+  two | CharField | Related: -
+  three | CharField | Related: -
+  four | CharField | Related: -
+  five | CharField | Related: -
+  merge | BooleanField | Related: -
+  remark | TextField | Related: -
+
+MODEL: Quality.SubconJobworkreworkQty
+  id | BigAutoField | Related: -
+  qc | ForeignKey | Related: Quality.SubconJobworkQCInfo
+  description | CharField | Related: -
+  qty | CharField | Related: -
+  supplier | CharField | Related: -
+
+MODEL: Quality.SubconJobworkrejectQty
+  id | BigAutoField | Related: -
+  qc | ForeignKey | Related: Quality.SubconJobworkQCInfo
+  description | CharField | Related: -
+  qty | CharField | Related: -
+  supplier | CharField | Related: -
+
+MODEL: Quality.SalesReturnQcInfo
+  id | BigAutoField | Related: -
+  rejection_series | CharField | Related: -
+  qc_no | CharField | Related: -
+  qc_date | DateField | Related: -
+  cust_vender_name | CharField | Related: -
+  select_item | CharField | Related: -
+  part_code | CharField | Related: -
+  heat_no | CharField | Related: -
+  New_heat_no | CharField | Related: -
+  return_qty | CharField | Related: -
+  ok_qty | CharField | Related: -
+  rework_qty | CharField | Related: -
+  reject_qty | CharField | Related: -
+  rework_reason | CharField | Related: -
+  reject_reason | CharField | Related: -
+  action_plan | CharField | Related: -
+  action | CharField | Related: -
+  action_date | DateField | Related: -
+  remark | TextField | Related: -
+  inspected_by | CharField | Related: -
+  approved_by | CharField | Related: -
+
+MODEL: Quality.SalesReturnDimensional
+  id | BigAutoField | Related: -
+  qc | ForeignKey | Related: Quality.SalesReturnQcInfo
+  test_no | CharField | Related: -
+  test_description | CharField | Related: -
+  specification | CharField | Related: -
+  dimensions | CharField | Related: -
+  tol_sub | CharField | Related: -
+  tol_add | CharField | Related: -
+  methods_of_check | CharField | Related: -
+  one | CharField | Related: -
+  two | CharField | Related: -
+  three | CharField | Related: -
+  four | CharField | Related: -
+  five | CharField | Related: -
+  remark | TextField | Related: -
+
+MODEL: Quality.SalesReturnvisulainspection
+  id | BigAutoField | Related: -
+  qc | ForeignKey | Related: Quality.SalesReturnQcInfo
+  test_no | CharField | Related: -
+  test_description | CharField | Related: -
+  check_points | CharField | Related: -
+  actual_observation | CharField | Related: -
+  one | CharField | Related: -
+  two | CharField | Related: -
+  three | CharField | Related: -
+  four | CharField | Related: -
+  five | CharField | Related: -
+  merge | BooleanField | Related: -
+  remark | TextField | Related: -
+
+MODEL: Planning.ProductionSchedule
+  id | BigAutoField | Related: -
+  schedule_month | ForeignKey | Related: Settings.ScheduleMonthMaster
+  rev_no | CharField | Related: -
+  customer_name | CharField | Related: -
+  so_no_date | DateField | Related: -
+  po_no_date | DateField | Related: -
+  schedule_no | CharField | Related: -
+  item_no | CharField | Related: -
+  item_code | CharField | Related: -
+  item_description | CharField | Related: -
+  sch_rec_on | DateField | Related: -
+  sch_qty | CharField | Related: -
+  buffer_qty | CharField | Related: -
+  next_month_sc | CharField | Related: -
+  due_dispatch_date | DateField | Related: -
+
+MODEL: Planning.UpdateItemWiseMinMax
+  id | BigAutoField | Related: -
+  item_no | CharField | Related: -
+  item_code | CharField | Related: -
+  description | CharField | Related: -
+  item_groups | CharField | Related: -
+  main_groups | CharField | Related: -
+  unit | CharField | Related: -
+  tariff_no | CharField | Related: -
+  min_level | DecimalField | Related: -
+  re_order_level | DecimalField | Related: -
+  max_level | DecimalField | Related: -
+  min_order | DecimalField | Related: -
+  max_order | DecimalField | Related: -
+  grn_tol_sub | DecimalField | Related: -
+  grn_tol_add | DecimalField | Related: -
+  user | CharField | Related: -
+
+MODEL: Planning.DispatchPlan
+  id | BigAutoField | Related: -
+  plan_date | DateField | Related: -
+  customer_name | CharField | Related: -
+  item | CharField | Related: -
+  stock | CharField | Related: -
+  plan_quantity | CharField | Related: -
+  heat_code | CharField | Related: -
+  heat_no | CharField | Related: -
+  cust_ref_challan_no | CharField | Related: -
+  po_no | CharField | Related: -
+  select_material | CharField | Related: -
+  machine | CharField | Related: -
+  die_no | CharField | Related: -
+  material | TextField | Related: -
+  weigth | CharField | Related: -
+  tray_weigth | CharField | Related: -
+  dept_ppc | CharField | Related: -
+  dept_cc | CharField | Related: -
+  optional_fields | BooleanField | Related: -
+  remark | TextField | Related: -
+
+MODEL: Account.PendingBillGrnlist
+  id | BigAutoField | Related: -
+  grn_no | CharField | Related: -
+  grn_date | DateField | Related: -
+  challan_no | CharField | Related: -
+  challan_date | DateField | Related: -
+  invoice_no | CharField | Related: -
+  invoice_date | DateField | Related: -
+  supplier_name | CharField | Related: -
+  po_no | CharField | Related: -
+  total | CharField | Related: -
+  user | CharField | Related: -
+  select | BooleanField | Related: -
+
+MODEL: Account.BillRegister
+  id | BigAutoField | Related: -
+  plant | CharField | Related: -
+  bill_type | CharField | Related: -
+  series_no | CharField | Related: -
+  no | CharField | Related: -
+  supplier_name | CharField | Related: -
+  item_name | CharField | Related: -
+  rate | DecimalField | Related: -
+  qty | DecimalField | Related: -
+  fwd_charges | CharField | Related: -
+  transport_charged | CharField | Related: -
+  insurence | CharField | Related: -
+  installation_charges | CharField | Related: -
+  other_charges | CharField | Related: -
+  challan_date | DateField | Related: -
+  payment_days_terms | CharField | Related: -
+  tds | CharField | Related: -
+  sub_total | CharField | Related: -
+  challan_no | CharField | Related: -
+  payment_date | DateField | Related: -
+  other_amt | CharField | Related: -
+  assable_value | CharField | Related: -
+  posting_date | DateField | Related: -
+  round_of_amt | CharField | Related: -
+  net_total | DecimalField | Related: -
+  remark | TextField | Related: -
+
+MODEL: Account.BillRegisterItem
+  id | BigAutoField | Related: -
+  bill_register | ForeignKey | Related: Account.BillRegister
+  grn_no | CharField | Related: -
+  chall_no | CharField | Related: -
+  po_no | CharField | Related: -
+  item_code | CharField | Related: -
+  item_no | CharField | Related: -
+  item_description | CharField | Related: -
+  hsn_code | CharField | Related: -
+  rate | DecimalField | Related: -
+  grn_qty | CharField | Related: -
+  discount | DecimalField | Related: -
+  cgst | DecimalField | Related: -
+  sgst | DecimalField | Related: -
+  igst | DecimalField | Related: -
+  cgst_amt | DecimalField | Related: -
+  sgst_amt | DecimalField | Related: -
+  igst_amt | DecimalField | Related: -
+  total | DecimalField | Related: -
+  glid | CharField | Related: -
+  remark | TextField | Related: -
+
+MODEL: Account.JobworkBillRegister
+  id | BigAutoField | Related: -
+  series_no | CharField | Related: -
+  bill_no | CharField | Related: -
+  supplier | CharField | Related: -
+  inv_challan_no | CharField | Related: -
+  inv_challan_date | DateField | Related: -
+  payment_terms_days | CharField | Related: -
+  payment_date | DateField | Related: -
+  posting_date | DateField | Related: -
+  assable_value | DecimalField | Related: -
+  tds | CharField | Related: -
+  tcs | CharField | Related: -
+  round_of_amt | CharField | Related: -
+  grand_total | DecimalField | Related: -
+  pack_forward_charge | CharField | Related: -
+  transport_charge | CharField | Related: -
+  insurance | CharField | Related: -
+  installation_charge | CharField | Related: -
+  ohter_amount | CharField | Related: -
+  add_item | CharField | Related: -
+  total_qty | DecimalField | Related: -
+  sub_total | DecimalField | Related: -
+  dis_total | DecimalField | Related: -
+  basic_total | DecimalField | Related: -
+  cgst_total | DecimalField | Related: -
+  sgst_total | DecimalField | Related: -
+  igst_total | DecimalField | Related: -
+  total_tax | DecimalField | Related: -
+  other_charge | DecimalField | Related: -
+  bill_amount | DecimalField | Related: -
+  tds_amt | DecimalField | Related: -
+  tcs_amt | DecimalField | Related: -
+  final_amount | DecimalField | Related: -
+  remark | TextField | Related: -
+
+MODEL: Account.JobworkBillRegisterItem
+  id | BigAutoField | Related: -
+  bill_register | ForeignKey | Related: Account.JobworkBillRegister
+  grn_no | CharField | Related: -
+  chal_no | CharField | Related: -
+  po_no | CharField | Related: -
+  item_no | CharField | Related: -
+  item_code | CharField | Related: -
+  item_description | CharField | Related: -
+  hsn_code | CharField | Related: -
+  rate | DecimalField | Related: -
+  grn_qty | DecimalField | Related: -
+  challan_qty | DecimalField | Related: -
+  dis | DecimalField | Related: -
+  dis_amt | DecimalField | Related: -
+  total | DecimalField | Related: -
+  cgst | DecimalField | Related: -
+  sgst | DecimalField | Related: -
+  igst | DecimalField | Related: -
+  cgst_amt | DecimalField | Related: -
+  sgst_amt | DecimalField | Related: -
+  igst_amt | DecimalField | Related: -
+  glid | CharField | Related: -
+  tds | BooleanField | Related: -
+
+MODEL: Account.GeneralLedgerMaster
+  id | BigAutoField | Related: -
+  gl_code | CharField | Related: -
+  gl_description | CharField | Related: -
+  gl_category | CharField | Related: -
+  user | CharField | Related: -
+
+MODEL: Maintenance.ToolManagement
+  id | BigAutoField | Related: -
+  item_no | CharField | Related: -
+  item_description | CharField | Related: -
+  part_code | CharField | Related: -
+  tool_code | CharField | Related: -
+  tool_description | CharField | Related: -
+  make | CharField | Related: -
+  tool_life | CharField | Related: -
+  no_of_reshaping_tool | CharField | Related: -
+  total_life | CharField | Related: -
+  total_required | DecimalField | Related: -
